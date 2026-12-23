@@ -10,7 +10,7 @@ https://github.com/mcleodm3/flashcard-sets
 
 When catalog import is available in the app, open Import, paste the repository URL and choose the sets you want. Each set is imported and updated independently.
 
-The catalog is currently empty. Sets will be added as they are reviewed and validated.
+The catalog contains reviewed, validated sets. Visual sets will be added when their image assets are complete.
 
 ## Repository structure
 
@@ -25,6 +25,8 @@ sets/
 The root catalog lists the published sets by stable ID, title and manifest path. Every set is self-contained and versioned independently.
 
 ## Authoring and updates
+
+See [AUTHORING_GUIDE.md](AUTHORING_GUIDE.md) for set structure, image rules, stable IDs, versioning and publishing.
 
 - Follow the draft card-set and publisher catalog standards used by the app.
 - Give each new set a unique UUID and use stable card IDs within it.
