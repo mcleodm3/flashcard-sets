@@ -1,0 +1,1401 @@
+{
+  "schemaVersion": 1,
+  "id": "4c8a4905-79ae-5dd6-b718-6cab0e4d4419",
+  "contentVersion": 2,
+  "title": "General Knowledge Trivia",
+  "description": "Family-friendly factual trivia with a mix of accessible and challenging questions.",
+  "language": "en",
+  "reversible": false,
+  "categories": [
+    {
+      "id": "history",
+      "title": "History"
+    },
+    {
+      "id": "geography",
+      "title": "Geography"
+    },
+    {
+      "id": "science-and-nature",
+      "title": "Science and Nature"
+    },
+    {
+      "id": "arts-and-literature",
+      "title": "Arts and Literature"
+    },
+    {
+      "id": "sports-and-games",
+      "title": "Sports and Games"
+    },
+    {
+      "id": "film-and-television",
+      "title": "Film and Television"
+    },
+    {
+      "id": "food-and-drink",
+      "title": "Food and Drink"
+    }
+  ],
+  "cards": [
+    {
+      "id": "giza-pyramids",
+      "category": "history",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which country is home to the pyramids at Giza?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Egypt**\n\nThese funerary monuments are part of the ancient necropolis of Memphis."
+        }
+      ]
+    },
+    {
+      "id": "pompeii-volcano",
+      "category": "history",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which volcano buried Pompeii in the eruption of AD 79?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Mount Vesuvius**\n\nThe eruption also affected nearby communities in the region of Campania."
+        }
+      ]
+    },
+    {
+      "id": "gutenberg-book",
+      "category": "history",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which famous book printed by Gutenberg became a landmark of movable-type printing in Western Europe?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**The Gutenberg Bible**\n\nIt is a milestone in the transition from handwritten manuscripts to printed books."
+        }
+      ]
+    },
+    {
+      "id": "magna-carta",
+      "category": "history",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which English king sealed Magna Carta in 1215?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**King John**\n\nThe charter established important limits on the power of the ruler."
+        }
+      ]
+    },
+    {
+      "id": "wright-flight",
+      "category": "history",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which brother piloted the Wright Flyer on its historic first flight on December 17, 1903?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Orville Wright**\n\nHe and Wilbur made four flights that day near Kitty Hawk, North Carolina."
+        }
+      ]
+    },
+    {
+      "id": "apollo-first",
+      "category": "history",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Who was the first person to step onto the surface of the Moon?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Neil Armstrong**\n\nApollo 11 was the first mission to land humans on the Moon."
+        }
+      ]
+    },
+    {
+      "id": "bastille-date",
+      "category": "history",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "On what day and month is France's national holiday celebrated?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**July 14**\n\nThe date recalls the revolutionary events of 1789, including the storming of the Bastille."
+        }
+      ]
+    },
+    {
+      "id": "great-wall",
+      "category": "history",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which present-day country contains the Great Wall, a defensive system developed over many centuries?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**China**\n\nDifferent Chinese dynasties built and expanded sections of the wall."
+        }
+      ]
+    },
+    {
+      "id": "machu-picchu",
+      "category": "history",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which civilization built Machu Picchu?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**The Inca**\n\nThe site sits high in the Andes in present-day Peru."
+        }
+      ]
+    },
+    {
+      "id": "rosetta",
+      "category": "history",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which three scripts are inscribed on the Rosetta Stone?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Hieroglyphic, Demotic and Greek**\n\nThe parallel inscriptions helped scholars decipher Egyptian hieroglyphs."
+        }
+      ]
+    },
+    {
+      "id": "tutankhamun",
+      "category": "history",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which pharaoh's tomb did Howard Carter discover in 1922?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Tutankhamun**\n\nThe discovery followed years of archaeological searching."
+        }
+      ]
+    },
+    {
+      "id": "modern-olympics",
+      "category": "history",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "In which city did the first modern Olympic Games take place in 1896?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Athens**\n\nThis revival of the ancient games was held in Greece."
+        }
+      ]
+    },
+    {
+      "id": "pacific",
+      "category": "geography",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which ocean is Earth's largest by surface area?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Pacific Ocean**\n\nIt covers more area than any other ocean basin."
+        }
+      ]
+    },
+    {
+      "id": "arctic",
+      "category": "geography",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which is the smallest of Earth's five commonly recognized oceans?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Arctic Ocean**\n\nIt lies around the North Pole."
+        }
+      ]
+    },
+    {
+      "id": "sahara",
+      "category": "geography",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "What is the world's largest hot desert?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Sahara**\n\nIt stretches across northern Africa. Only the cold polar deserts are larger."
+        }
+      ]
+    },
+    {
+      "id": "cold-desert",
+      "category": "geography",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "What continent contains the world's largest desert, when cold deserts are included?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Antarctica**\n\nDeserts are defined by low precipitation, not by temperature."
+        }
+      ]
+    },
+    {
+      "id": "baikal",
+      "category": "geography",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which lake in Siberia is the world's deepest?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Lake Baikal**\n\nThis ancient lake contains an extraordinary freshwater ecosystem."
+        }
+      ]
+    },
+    {
+      "id": "everest",
+      "category": "geography",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "What is the highest mountain above mean sea level?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Mount Everest**\n\nA different measurement from the base of a mountain can produce a different record holder."
+        }
+      ]
+    },
+    {
+      "id": "panama-canal",
+      "category": "geography",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which two major oceans are linked by the Panama Canal?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Atlantic and Pacific oceans**\n\nShips use locks to change elevation during their passage."
+        }
+      ]
+    },
+    {
+      "id": "barrier-reef",
+      "category": "geography",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Off the coast of which country lies the Great Barrier Reef?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Australia**\n\nThe huge reef system is a UNESCO World Heritage Site."
+        }
+      ]
+    },
+    {
+      "id": "grand-canyon",
+      "category": "geography",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which river played the principal role in carving the Grand Canyon?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Colorado River**\n\nDowncutting by the river has exposed layers of rock over time."
+        }
+      ]
+    },
+    {
+      "id": "mid-atlantic",
+      "category": "geography",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which island nation sits astride the Mid-Atlantic Ridge?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Iceland**\n\nThe ridge is a boundary where tectonic plates move apart."
+        }
+      ]
+    },
+    {
+      "id": "danube",
+      "category": "geography",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which European river has a basin that drains into the Black Sea and includes Vienna and Budapest?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Danube**\n\nThe river basin covers a substantial part of continental Europe."
+        }
+      ]
+    },
+    {
+      "id": "closest-planet",
+      "category": "science-and-nature",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which planet is closest to the Sun?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Mercury**\n\nIt is also the smallest of the eight planets."
+        }
+      ]
+    },
+    {
+      "id": "jupiter",
+      "category": "science-and-nature",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which planet is the largest in our solar system?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Jupiter**\n\nJupiter is a gas giant."
+        }
+      ]
+    },
+    {
+      "id": "saturn",
+      "category": "science-and-nature",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which planet is the second largest in our solar system?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Saturn**\n\nSaturn is famous for its conspicuous ring system."
+        }
+      ]
+    },
+    {
+      "id": "neptune",
+      "category": "science-and-nature",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which of the eight planets is farthest from the Sun?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Neptune**\n\nIt is classified as an ice giant, like Uranus."
+        }
+      ]
+    },
+    {
+      "id": "pluto-class",
+      "category": "science-and-nature",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "How is Pluto classified in the modern International Astronomical Union system?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Dwarf planet**\n\nPluto was reclassified in 2006."
+        }
+      ]
+    },
+    {
+      "id": "ceres",
+      "category": "science-and-nature",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which dwarf planet lies in the asteroid belt between Mars and Jupiter?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Ceres**\n\nCeres is the largest object in that belt."
+        }
+      ]
+    },
+    {
+      "id": "speed-of-light",
+      "category": "science-and-nature",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Approximately how many kilometers per second does light travel in a vacuum?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**300,000 km/s**\n\nThe exact defined value is 299,792.458 km/s."
+        }
+      ]
+    },
+    {
+      "id": "water-freeze",
+      "category": "science-and-nature",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "At standard atmospheric pressure, about what temperature in Celsius does pure water freeze?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**0°C**\n\nThis is the familiar freezing point on the Celsius scale."
+        }
+      ]
+    },
+    {
+      "id": "photosynthesis",
+      "category": "science-and-nature",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "What process allows plants to use light energy to make sugars?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Photosynthesis**\n\nPlants use light, water and carbon dioxide to produce glucose."
+        }
+      ]
+    },
+    {
+      "id": "heart-chambers",
+      "category": "science-and-nature",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "How many chambers does a typical human heart have?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Four**\n\nThere are two upper chambers and two lower chambers."
+        }
+      ]
+    },
+    {
+      "id": "oxygen-symbol",
+      "category": "science-and-nature",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "What chemical element has the symbol O?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Oxygen**\n\nChemical symbols uniquely identify elements in the periodic table."
+        }
+      ]
+    },
+    {
+      "id": "sound-vacuum",
+      "category": "science-and-nature",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Can ordinary sound waves travel through a perfect vacuum?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**No**\n\nUnlike light, sound needs matter through which to propagate."
+        }
+      ]
+    },
+    {
+      "id": "mona-lisa",
+      "category": "arts-and-literature",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Who painted the Mona Lisa?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Leonardo da Vinci**\n\nThe portrait is housed at the Louvre in Paris."
+        }
+      ]
+    },
+    {
+      "id": "starry-night",
+      "category": "arts-and-literature",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Who painted The Starry Night in 1889?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Vincent van Gogh**\n\nVan Gogh drew inspiration from his time at Saint-Rémy in southern France."
+        }
+      ]
+    },
+    {
+      "id": "pearl-earring",
+      "category": "arts-and-literature",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Who painted Girl with a Pearl Earring?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Johannes Vermeer**\n\nThe work is held by the Mauritshuis in The Hague."
+        }
+      ]
+    },
+    {
+      "id": "great-wave",
+      "category": "arts-and-literature",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which Japanese artist created the famous woodblock print The Great Wave off Kanagawa?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Katsushika Hokusai**\n\nIt belongs to a series of views of Mount Fuji."
+        }
+      ]
+    },
+    {
+      "id": "pride-prejudice",
+      "category": "arts-and-literature",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Who wrote Pride and Prejudice?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Jane Austen**\n\nThe novel was published in 1813."
+        }
+      ]
+    },
+    {
+      "id": "don-quixote",
+      "category": "arts-and-literature",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Who wrote Don Quixote?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Miguel de Cervantes**\n\nThe story follows a man who sets out as a would-be knight."
+        }
+      ]
+    },
+    {
+      "id": "hobbit",
+      "category": "arts-and-literature",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Who wrote The Hobbit?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**J. R. R. Tolkien**\n\nThe success of this novel led to his writing The Lord of the Rings."
+        }
+      ]
+    },
+    {
+      "id": "little-prince",
+      "category": "arts-and-literature",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Who wrote The Little Prince?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Antoine de Saint-Exupéry**\n\nThe author was also an aviator."
+        }
+      ]
+    },
+    {
+      "id": "hamlet",
+      "category": "arts-and-literature",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which Shakespeare play centers on a prince of Denmark?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Hamlet**\n\nIt is one of Shakespeare's best-known tragedies."
+        }
+      ]
+    },
+    {
+      "id": "macbeth",
+      "category": "arts-and-literature",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which Shakespeare play features a Scottish nobleman and three witches?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Macbeth**\n\nShakespeare drew on Scottish history for the tragedy."
+        }
+      ]
+    },
+    {
+      "id": "nutcracker",
+      "category": "arts-and-literature",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Who composed the music for the ballet The Nutcracker?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Pyotr Ilyich Tchaikovsky**\n\nThe score is especially familiar through holiday performances."
+        }
+      ]
+    },
+    {
+      "id": "ode-joy",
+      "category": "arts-and-literature",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which Beethoven symphony features a choral finale incorporating Ode to Joy?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Symphony No. 9**\n\nThe lyrics were drawn from a poem by Friedrich Schiller."
+        }
+      ]
+    },
+    {
+      "id": "olympic-rings",
+      "category": "sports-and-games",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "How many interlocking rings make up the Olympic symbol?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Five**\n\nThey represent the coming together of athletes from around the world."
+        }
+      ]
+    },
+    {
+      "id": "baseball-outs",
+      "category": "sports-and-games",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "How many outs end a half-inning of baseball?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Three**\n\nThree outs are also counted as one inning pitched for a pitcher."
+        }
+      ]
+    },
+    {
+      "id": "soccer-players",
+      "category": "sports-and-games",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "What is the maximum number of players one team may have on the field in standard association football?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Eleven**\n\nOne of the eleven must be the goalkeeper."
+        }
+      ]
+    },
+    {
+      "id": "basketball-players",
+      "category": "sports-and-games",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "In a full-court basketball game, how many players does each team have on the court?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Five**\n\nThree-on-three basketball is a separate format."
+        }
+      ]
+    },
+    {
+      "id": "volleyball-players",
+      "category": "sports-and-games",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "How many players from each team are in play during standard indoor volleyball?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Six**\n\nTeams rotate through their court positions."
+        }
+      ]
+    },
+    {
+      "id": "tennis-love",
+      "category": "sports-and-games",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "In tennis scoring, what word means zero points?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Love**\n\nThe scoring sequence uses 15, 30 and 40 before a game-winning point."
+        }
+      ]
+    },
+    {
+      "id": "tennis-deuce",
+      "category": "sports-and-games",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "In a standard tennis game with advantage scoring, what is the score called when both players have 40?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Deuce**\n\nThe eventual winner must then win two points in succession."
+        }
+      ]
+    },
+    {
+      "id": "golf-birdie",
+      "category": "sports-and-games",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "What is the golf term for completing a hole in one stroke under par?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Birdie**\n\nThe term began as American golf slang around the turn of the twentieth century."
+        }
+      ]
+    },
+    {
+      "id": "golf-eagle",
+      "category": "sports-and-games",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "What is the golf term for two strokes under par on a hole?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Eagle**\n\nIt followed the introduction of the term birdie."
+        }
+      ]
+    },
+    {
+      "id": "hockey-puck",
+      "category": "sports-and-games",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "What object do players try to shoot into the goal in standard ice hockey?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Puck**\n\nIt is a small flat disk rather than a ball."
+        }
+      ]
+    },
+    {
+      "id": "badminton-shuttle",
+      "category": "sports-and-games",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "What is the projectile struck back and forth in badminton called?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Shuttlecock (shuttle)**\n\nThe international rules specify how shuttles are constructed."
+        }
+      ]
+    },
+    {
+      "id": "cricket-over",
+      "category": "sports-and-games",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "How many legal balls ordinarily make up an over in cricket?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Six**\n\nDeliveries such as wides and no-balls are not counted toward the six legal balls."
+        }
+      ]
+    },
+    {
+      "id": "toy-story",
+      "category": "film-and-television",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which 1995 movie was the first fully computer-animated feature film?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Toy Story**\n\nIt introduced Pixar's characters Woody and Buzz Lightyear."
+        }
+      ]
+    },
+    {
+      "id": "wizard-oz",
+      "category": "film-and-television",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Who played Dorothy in the 1939 film The Wizard of Oz?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Judy Garland**\n\nDorothy Gale became one of Garland's best-known roles."
+        }
+      ]
+    },
+    {
+      "id": "return-king",
+      "category": "film-and-television",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which Lord of the Rings film won all eleven of its Oscar nominations at the 2004 ceremony?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**The Return of the King**\n\nPeter Jackson won as director, co-writer and producer."
+        }
+      ]
+    },
+    {
+      "id": "titanic",
+      "category": "film-and-television",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Who directed the 1997 film Titanic?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**James Cameron**\n\nThe film won the Academy Award for directing in 1998."
+        }
+      ]
+    },
+    {
+      "id": "beauty-beast",
+      "category": "film-and-television",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which fully animated feature became the first such film nominated for the Best Picture Oscar?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Beauty and the Beast**\n\nIt also won awards for its music at the 1992 ceremony."
+        }
+      ]
+    },
+    {
+      "id": "et-music",
+      "category": "film-and-television",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Who composed the Oscar-winning score for E.T. the Extra-Terrestrial?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**John Williams**\n\nThe music won the original score award at the 1983 ceremony."
+        }
+      ]
+    },
+    {
+      "id": "jurassic-park",
+      "category": "film-and-television",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which 1993 movie about a dinosaur theme park won the Oscar for visual effects in 1994?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Jurassic Park**\n\nIt also won Academy Awards for sound-related work."
+        }
+      ]
+    },
+    {
+      "id": "spirited-away",
+      "category": "film-and-television",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which Hayao Miyazaki film won Best Animated Feature at the 2003 Academy Awards?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Spirited Away**\n\nIt competed with films including Ice Age and Lilo & Stitch."
+        }
+      ]
+    },
+    {
+      "id": "sound-music",
+      "category": "film-and-television",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which musical won Best Picture at the Academy Awards held in 1966?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**The Sound of Music**\n\nThe film also won the directing award at that ceremony."
+        }
+      ]
+    },
+    {
+      "id": "sesame-street",
+      "category": "film-and-television",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "What children's television program first aired in November 1969 and features Big Bird?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Sesame Street**\n\nIt has introduced generations of children to educational stories and characters."
+        }
+      ]
+    },
+    {
+      "id": "star-trek",
+      "category": "film-and-television",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which science-fiction television series originally aired from 1966 to 1969 and featured Captain James T. Kirk?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Star Trek (The Original Series)**\n\nThe series followed the crew of the USS Enterprise."
+        }
+      ]
+    },
+    {
+      "id": "hummus",
+      "category": "food-and-drink",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "What legume is the principal ingredient in traditional hummus?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Chickpea (garbanzo bean)**\n\nHummus is commonly prepared with tahini, lemon juice and garlic."
+        }
+      ]
+    },
+    {
+      "id": "tofu",
+      "category": "food-and-drink",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "What bean is used to make traditional tofu?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Soybean**\n\nTofu is a food made from soybean curd."
+        }
+      ]
+    },
+    {
+      "id": "saffron",
+      "category": "food-and-drink",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which prized spice comes from the stigmas of Crocus sativus?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Saffron**\n\nThe flower parts give food a distinctive color and flavor."
+        }
+      ]
+    },
+    {
+      "id": "kimchi",
+      "category": "food-and-drink",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "What Korean dish is made from seasoned fermented vegetables, often including cabbage?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Kimchi**\n\nThere are many varieties made with different vegetables."
+        }
+      ]
+    },
+    {
+      "id": "chocolate",
+      "category": "food-and-drink",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which plant's seeds are the starting ingredient for chocolate?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Cacao (cocoa)**\n\nThe seeds are processed into chocolate products."
+        }
+      ]
+    },
+    {
+      "id": "halloumi",
+      "category": "food-and-drink",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which Mediterranean island nation is traditionally associated with halloumi cheese?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Cyprus**\n\nHalloumi is a firm cheese with a distinctive texture."
+        }
+      ]
+    },
+    {
+      "id": "sushi",
+      "category": "food-and-drink",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "In Japanese sushi, what grain is used as the base?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Rice**\n\nSushi developed from earlier methods of preparing fish and rice."
+        }
+      ]
+    },
+    {
+      "id": "vanilla",
+      "category": "food-and-drink",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Vanilla flavoring comes from the fruit of what type of flowering plant?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Orchid**\n\nVanilla extract is made from the fruit of certain vanilla orchids."
+        }
+      ]
+    },
+    {
+      "id": "maple-syrup",
+      "category": "food-and-drink",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Maple syrup is made by concentrating what liquid from a tree?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Sap**\n\nWater is removed to make a concentrated sweet syrup."
+        }
+      ]
+    },
+    {
+      "id": "tortilla",
+      "category": "food-and-drink",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which grain is cooked in limewater to make masa, the dough for traditional Mexican tortillas?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Maize (corn)**\n\nThe process is called nixtamalization."
+        }
+      ]
+    }
+  ]
+}
