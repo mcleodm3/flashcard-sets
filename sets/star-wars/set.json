@@ -1,0 +1,1257 @@
+{
+  "schemaVersion": 1,
+  "id": "a937a22f-865f-54c4-a30a-1859446c8f26",
+  "contentVersion": 4,
+  "title": "Star Wars Trivia",
+  "description": "Trivia from Episodes I–VI and the making of the films. Includes text and visual identification cards.",
+  "language": "en",
+  "reversible": false,
+  "categories": [
+    {
+      "id": "characters",
+      "title": "Characters"
+    },
+    {
+      "id": "ships-and-vehicles",
+      "title": "Ships and Vehicles"
+    },
+    {
+      "id": "planets-and-locations",
+      "title": "Planets and Locations"
+    },
+    {
+      "id": "creatures-and-droids",
+      "title": "Creatures and Droids"
+    },
+    {
+      "id": "story-and-events",
+      "title": "Story and Events"
+    },
+    {
+      "id": "behind-the-scenes",
+      "title": "Behind the Scenes"
+    }
+  ],
+  "cards": [
+    {
+      "id": "qui-gon-master",
+      "category": "characters",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Who was Obi-Wan Kenobi's Jedi Master in The Phantom Menace?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Qui-Gon Jinn**\n\nQui-Gon was the Jedi who recognized Anakin's unusual potential."
+        }
+      ]
+    },
+    {
+      "id": "dooku-sith-name",
+      "category": "characters",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "What Sith name did Count Dooku adopt?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Darth Tyranus**\n\nDooku had previously trained under Yoda before joining Darth Sidious."
+        }
+      ]
+    },
+    {
+      "id": "mace-color",
+      "category": "characters",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "What color is the blade of Mace Windu's lightsaber?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Purple**\n\nThe distinctive amethyst-colored blade sets him apart from many other Jedi."
+        }
+      ]
+    },
+    {
+      "id": "padme-homeworld",
+      "category": "characters",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Padmé Amidala served as queen and later senator of which world?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Naboo**\n\nHer political career began before the Clone Wars."
+        }
+      ]
+    },
+    {
+      "id": "lando-role",
+      "category": "characters",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "What position did Lando Calrissian hold at Cloud City when Han arrived?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Administrator (Baron Administrator)**\n\nLando oversaw the facility that collected gas from Bespin's atmosphere."
+        }
+      ]
+    },
+    {
+      "id": "obi-apprentice",
+      "category": "characters",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Who became Obi-Wan Kenobi's Jedi apprentice at the end of Episode I?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Anakin Skywalker**\n\nObi-Wan subsequently trained Anakin before becoming Luke's mentor."
+        }
+      ]
+    },
+    {
+      "id": "leia-twin",
+      "category": "characters",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Who is Princess Leia's twin brother?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Luke Skywalker**\n\nTheir parents were Anakin Skywalker and Padmé Amidala."
+        }
+      ]
+    },
+    {
+      "id": "falcon-kessel",
+      "category": "ships-and-vehicles",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "According to Han Solo's boast in A New Hope, the Millennium Falcon made the Kessel Run in less than how many parsecs?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Twelve**\n\nThe boast uses parsecs, a unit of distance rather than time."
+        }
+      ]
+    },
+    {
+      "id": "falcon-freighter",
+      "category": "ships-and-vehicles",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "What type of ship is the Millennium Falcon, before its extensive modifications?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Corellian light freighter**\n\nHan Solo and Lando Calrissian both owned the ship at different points."
+        }
+      ]
+    },
+    {
+      "id": "rebel-ship-hoth",
+      "category": "ships-and-vehicles",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "What type of modified airspeeder did the Rebels use for patrols on Hoth?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Snowspeeder (modified T-47 airspeeder)**\n\nThe Rebels adapted the craft to work in Hoth's punishing cold."
+        }
+      ]
+    },
+    {
+      "id": "jango-ship-heir",
+      "category": "ships-and-vehicles",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Who inherited Jango Fett's starship?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Boba Fett**\n\nJango's son went on to become a bounty hunter in his own right."
+        }
+      ]
+    },
+    {
+      "id": "x-wing-pilot",
+      "category": "ships-and-vehicles",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which Rebel pilot fires the shot that destroys the first Death Star from an X-wing?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Luke Skywalker**\n\nThe X-wing was a small Rebel starfighter."
+        }
+      ]
+    },
+    {
+      "id": "y-wing-role",
+      "category": "ships-and-vehicles",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which Rebel starfighter, used since the Clone Wars, serves as a bomber as well as a fighter?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Y-wing**\n\nThe sturdy design continued serving multiple generations of pilots."
+        }
+      ]
+    },
+    {
+      "id": "tatooine-suns",
+      "category": "planets-and-locations",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "How many suns does Tatooine orbit?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Two**\n\nThe desert world is in the galaxy's Outer Rim."
+        }
+      ]
+    },
+    {
+      "id": "jedi-temple",
+      "category": "planets-and-locations",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "On which city-covered planet was the main Jedi Temple located during the prequel trilogy?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Coruscant**\n\nThe temple served as a major center of Jedi training and scholarship."
+        }
+      ]
+    },
+    {
+      "id": "gungans-world",
+      "category": "planets-and-locations",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which planet is home to the amphibious Gungans?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Naboo**\n\nThe Gungans share their world with the human Naboo population."
+        }
+      ]
+    },
+    {
+      "id": "cloud-city-planet",
+      "category": "planets-and-locations",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Cloud City floats in the atmosphere of which planet?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Bespin**\n\nIts economy includes the collection of Tibanna gas."
+        }
+      ]
+    },
+    {
+      "id": "geonosis-rings",
+      "category": "planets-and-locations",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "On which ringed, rocky planet near Tatooine does the first battle of the Clone Wars take place?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Geonosis**\n\nIts insectoid natives built droids for the Separatists. The planet lies outside the Republic."
+        }
+      ]
+    },
+    {
+      "id": "echo-base",
+      "category": "planets-and-locations",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "On which planet did the Rebels establish Echo Base?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Hoth**\n\nThe base was carved into ice caverns on the frozen world."
+        }
+      ]
+    },
+    {
+      "id": "yoda-hideout",
+      "category": "planets-and-locations",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which swamp-covered planet does Luke travel to in search of Yoda in The Empire Strikes Back?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Dagobah**\n\nYoda lived in hiding there after the fall of the Republic."
+        }
+      ]
+    },
+    {
+      "id": "mustafar-duel",
+      "category": "planets-and-locations",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "On which volcanic planet do Obi-Wan and Anakin duel in Revenge of the Sith?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Mustafar**\n\nIts terrain includes lava flows and volcanic mountains."
+        }
+      ]
+    },
+    {
+      "id": "chewbacca-species",
+      "category": "creatures-and-droids",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "What species is Chewbacca?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Wookiee**\n\nChewbacca is Han Solo's longtime companion and co-pilot."
+        }
+      ]
+    },
+    {
+      "id": "c3po-builder",
+      "category": "creatures-and-droids",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Who built C-3PO as a young boy?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Anakin Skywalker**\n\nC-3PO was designed for etiquette and communication."
+        }
+      ]
+    },
+    {
+      "id": "r2-droid-type",
+      "category": "creatures-and-droids",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "What class of droid is R2-D2?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Astromech droid**\n\nAstromechs can assist with starship repair and navigation."
+        }
+      ]
+    },
+    {
+      "id": "ewok-moon",
+      "category": "creatures-and-droids",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which forest moon is home to the Ewoks?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Endor (forest moon of Endor)**\n\nThe Ewoks help the Rebels in Return of the Jedi."
+        }
+      ]
+    },
+    {
+      "id": "bantha-world",
+      "category": "creatures-and-droids",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "On which desert planet do banthas roam in herds?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Tatooine**\n\nThese huge furry animals are adapted to a harsh desert environment."
+        }
+      ]
+    },
+    {
+      "id": "watto-species",
+      "category": "creatures-and-droids",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "What species is Watto, the junk dealer in The Phantom Menace?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Toydarian**\n\nWatto runs a business in Mos Espa and sponsors podracers."
+        }
+      ]
+    },
+    {
+      "id": "anakin-podrace",
+      "category": "story-and-events",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "What event does young Anakin win to earn his freedom in The Phantom Menace?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**A podrace (the Boonta Eve Classic)**\n\nHe defeats the reigning champion, Sebulba."
+        }
+      ]
+    },
+    {
+      "id": "clone-donor",
+      "category": "story-and-events",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Whose genetic material was used as the template for the clone army?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Jango Fett**\n\nObi-Wan discovers Jango on Kamino during his investigation."
+        }
+      ]
+    },
+    {
+      "id": "episodes-gap",
+      "category": "story-and-events",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "How many years separate the invasion of Naboo and the events at the beginning of Attack of the Clones?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Ten years**\n\nAnakin is now a young Jedi apprentice."
+        }
+      ]
+    },
+    {
+      "id": "anakin-new-name",
+      "category": "story-and-events",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "What name does Anakin take when he becomes the Emperor's apprentice in Revenge of the Sith?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Darth Vader**\n\nHis transformation accompanies the rise of the Galactic Empire."
+        }
+      ]
+    },
+    {
+      "id": "second-death-star-leader",
+      "category": "story-and-events",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which admiral commands the Rebel fleet in the attack on the second Death Star?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Admiral Ackbar**\n\nHe recognizes that the fleet has been drawn into a trap."
+        }
+      ]
+    },
+    {
+      "id": "empire-successor",
+      "category": "story-and-events",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "What government replaces the Galactic Republic in Revenge of the Sith?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**The Galactic Empire**\n\nThe Republic's fall completes the Sith plan to take power."
+        }
+      ]
+    },
+    {
+      "id": "princess-rescue",
+      "category": "story-and-events",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which princess is rescued by Luke and his allies in A New Hope?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Princess Leia**\n\nShe is a prominent leader in the Rebel Alliance."
+        }
+      ]
+    },
+    {
+      "id": "film-original-year",
+      "category": "behind-the-scenes",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "In what year was the first Star Wars film released in the United States?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**1977**\n\nThe original film later became known as Episode IV: A New Hope."
+        }
+      ]
+    },
+    {
+      "id": "director-new-hope",
+      "category": "behind-the-scenes",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Who directed the original Star Wars film?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**George Lucas**\n\nLucas also wrote the film."
+        }
+      ]
+    },
+    {
+      "id": "director-empire",
+      "category": "behind-the-scenes",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Who directed The Empire Strikes Back?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Irvin Kershner**\n\nThe fifth numbered episode was the follow-up to the original film."
+        }
+      ]
+    },
+    {
+      "id": "director-jedi",
+      "category": "behind-the-scenes",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Who directed Return of the Jedi?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Richard Marquand**\n\nIt concludes the original trilogy."
+        }
+      ]
+    },
+    {
+      "id": "original-score",
+      "category": "behind-the-scenes",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Who composed the Oscar-winning original score for Star Wars (1977)?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**John Williams**\n\nThe music won the Academy Award for original score in 1978."
+        }
+      ]
+    },
+    {
+      "id": "filming-tunisia",
+      "category": "behind-the-scenes",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "In which North African country did filming of the original Star Wars begin in March 1976?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Tunisia**\n\nThe desert locations helped create the world of Tatooine."
+        }
+      ]
+    },
+    {
+      "id": "location-tikal",
+      "category": "behind-the-scenes",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/location-tikal.jpg",
+          "alt": "Tall stepped stone temple rising from a grassy plaza."
+        },
+        {
+          "type": "text",
+          "text": "This ancient Maya city appears in A New Hope as part of the Rebel base on Yavin 4. What is its name?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Tikal**\n\nTikal lies in Guatemala. Its temples rise above the surrounding rainforest."
+        },
+        {
+          "type": "text",
+          "text": "Photo: Kaldari. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Tikal Temple I 02.jpg](https://commons.wikimedia.org/wiki/File:Tikal_Temple_I_02.jpg). JPEG resized and recompressed."
+        }
+      ],
+      "title": "Tall stepped stone temple rising from a grassy plaza"
+    },
+    {
+      "id": "location-finse",
+      "category": "behind-the-scenes",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/location-finse.jpg",
+          "alt": "Glacier between rocky mountain slopes beneath low clouds."
+        },
+        {
+          "type": "text",
+          "text": "In which country was the snowy landscape of Hoth filmed for The Empire Strikes Back?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Norway**\n\nThe crew filmed near Finse and the Hardangerjøkulen glacier."
+        },
+        {
+          "type": "text",
+          "text": "Photo: Graham Lewis. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). [Hardangerjoekulen.jpg](https://commons.wikimedia.org/wiki/File:Hardangerjoekulen.jpg). JPEG recompressed."
+        }
+      ],
+      "title": "Glacier between rocky mountain slopes beneath low clouds"
+    },
+    {
+      "id": "location-dantes-view",
+      "category": "behind-the-scenes",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/location-dantes-view.jpg",
+          "alt": "Pale salt flats below a steep desert ridge, with distant mountains."
+        },
+        {
+          "type": "text",
+          "text": "Which U.S. national park provided the view overlooking Mos Eisley in A New Hope?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Death Valley National Park**\n\nThe view from Dante's View was used for the scene in which Luke and Obi-Wan look toward Mos Eisley."
+        },
+        {
+          "type": "text",
+          "text": "Photo: Z3lvs. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Death Valley salt flats below steep slopes from Dante's View, Death Valley National Park.jpg](https://commons.wikimedia.org/wiki/File:Death_Valley_salt_flats_below_steep_slopes_from_Dante%27s_View%2C_Death_Valley_National_Park.jpg). JPEG resized and recompressed."
+        }
+      ],
+      "title": "Pale salt flats below a steep desert ridge, with distant mountains"
+    },
+    {
+      "id": "location-redwoods",
+      "category": "behind-the-scenes",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/location-redwoods.jpg",
+          "alt": "Tall reddish tree trunks rising in a green forest."
+        },
+        {
+          "type": "text",
+          "text": "Which U.S. state supplied the redwood forests used to depict Endor in Return of the Jedi?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**California**\n\nRedwood forests in the north of the state provided locations for the film."
+        },
+        {
+          "type": "text",
+          "text": "Photo: Jason Hollinger. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). [Redwood (993232132).jpg](https://commons.wikimedia.org/wiki/File:Redwood_%28993232132%29.jpg). JPEG resized and recompressed."
+        }
+      ],
+      "title": "Tall reddish tree trunks rising in a green forest"
+    },
+    {
+      "id": "location-seville",
+      "category": "behind-the-scenes",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/location-seville.jpg",
+          "alt": "Broad plaza with ornate buildings and horse-drawn carriages."
+        },
+        {
+          "type": "text",
+          "text": "This plaza doubled for the Naboo capital of Theed in Attack of the Clones. In which Spanish city is it located?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Seville**\n\nPlaza de España was used for scenes set in Theed."
+        },
+        {
+          "type": "text",
+          "text": "Photo: Yair Haklai. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Plaza de España-Seville.jpg](https://commons.wikimedia.org/wiki/File:Plaza_de_Espa%C3%B1a-Seville.jpg). JPEG recompressed."
+        }
+      ],
+      "title": "Broad plaza with ornate buildings and horse-drawn carriages"
+    },
+    {
+      "id": "location-como",
+      "category": "behind-the-scenes",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/location-como.jpg",
+          "alt": "Historic villa and landscaped garden above a lake."
+        },
+        {
+          "type": "text",
+          "text": "Anakin and Padmé's wedding was filmed at this Italian villa. Which lake does it overlook?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Lake Como**\n\nVilla del Balbianello in Lenno served as the Naboo lake retreat."
+        },
+        {
+          "type": "text",
+          "text": "Photo: Manuela Giraudo. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Villa del Balbianello sul lago di Como.jpg](https://commons.wikimedia.org/wiki/File:Villa_del_Balbianello_sul_lago_di_Como.jpg). JPEG resized and recompressed."
+        }
+      ],
+      "title": "Historic villa and landscaped garden above a lake"
+    },
+    {
+      "id": "location-etna",
+      "category": "behind-the-scenes",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/location-etna.jpg",
+          "alt": "Glowing red lava beneath dark clouds rising from a volcano."
+        },
+        {
+          "type": "text",
+          "text": "Footage of this volcano helped create Mustafar in Revenge of the Sith. What is the volcano called?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Mount Etna**\n\nThe real volcano is on the Italian island of Sicily."
+        },
+        {
+          "type": "text",
+          "text": "Photo: U.S. Navy, Photographer’s Mate 3rd Class Richard W. Williams. Public domain (U.S. Navy). [Mount Etna erupting 2002.jpg](https://commons.wikimedia.org/wiki/File:Mount_Etna_erupting_2002.jpg). JPEG resized and recompressed."
+        }
+      ],
+      "title": "Glowing red lava beneath dark clouds rising from a volcano"
+    },
+    {
+      "id": "portrait-ewan-mcgregor",
+      "category": "behind-the-scenes",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/portrait-ewan-mcgregor.jpg",
+          "alt": "Short-haired man in a dark jacket and scarf at night."
+        },
+        {
+          "type": "text",
+          "text": "Which Jedi did this actor play in the prequel trilogy?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Obi-Wan Kenobi**\n\nEwan McGregor played the younger version of the character originally portrayed by Alec Guinness."
+        },
+        {
+          "type": "text",
+          "text": "Photo: Greg2600. [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). [Ewan McGregor (48056106887).jpg](https://commons.wikimedia.org/wiki/File:Ewan_McGregor_%2848056106887%29.jpg). Cropped and recompressed JPEG."
+        }
+      ],
+      "title": "Short-haired man in a dark jacket and scarf at night"
+    },
+    {
+      "id": "portrait-natalie-portman",
+      "category": "behind-the-scenes",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/portrait-natalie-portman.jpg",
+          "alt": "Woman with shoulder-length brown hair wearing a patterned dress."
+        },
+        {
+          "type": "text",
+          "text": "Which Star Wars character did this actor portray?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Padmé Amidala**\n\nNatalie Portman played Padmé across the prequel trilogy."
+        },
+        {
+          "type": "text",
+          "text": "Photo: Gage Skidmore. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). [Natalie Portman by Gage Skidmore (cropped).jpg](https://commons.wikimedia.org/wiki/File:Natalie_Portman_by_Gage_Skidmore_%28cropped%29.jpg). JPEG resized and recompressed."
+        }
+      ],
+      "title": "Woman with shoulder-length brown hair wearing a patterned dress"
+    },
+    {
+      "id": "portrait-liam-neeson",
+      "category": "behind-the-scenes",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/portrait-liam-neeson.jpg",
+          "alt": "Gray-haired man in a dark suit and light shirt outdoors."
+        },
+        {
+          "type": "text",
+          "text": "Which Jedi Master did this actor portray in The Phantom Menace?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Qui-Gon Jinn**\n\nLiam Neeson played the Jedi who mentored Obi-Wan."
+        },
+        {
+          "type": "text",
+          "text": "Photo: Mario A. P.. [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). [Liam Neeson.jpg](https://commons.wikimedia.org/wiki/File:Liam_Neeson.jpg). Cropped and recompressed JPEG."
+        }
+      ],
+      "title": "Gray-haired man in a dark suit and light shirt outdoors"
+    },
+    {
+      "id": "portrait-samuel-jackson",
+      "category": "behind-the-scenes",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/portrait-samuel-jackson.jpg",
+          "alt": "Man in a dark baseball cap and glasses speaking into a microphone."
+        },
+        {
+          "type": "text",
+          "text": "Which member of the Jedi Council did this actor play?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Mace Windu**\n\nSamuel L. Jackson played Mace Windu in the prequel trilogy."
+        },
+        {
+          "type": "text",
+          "text": "Photo: Gage Skidmore. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). [Samuel L. Jackson by Gage Skidmore 2.jpg](https://commons.wikimedia.org/wiki/File:Samuel_L._Jackson_by_Gage_Skidmore_2.jpg). JPEG resized and recompressed."
+        }
+      ],
+      "title": "Man in a dark baseball cap and glasses speaking into a microphone"
+    },
+    {
+      "id": "portrait-ian-mcdiarmid",
+      "category": "behind-the-scenes",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/portrait-ian-mcdiarmid.jpg",
+          "alt": "Balding man with glasses holding a microphone."
+        },
+        {
+          "type": "text",
+          "text": "Which character did this actor play in both the prequel and original trilogies?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Palpatine (Darth Sidious / the Emperor)**\n\nIan McDiarmid portrayed the same character as both the Republic's chancellor and the Emperor."
+        },
+        {
+          "type": "text",
+          "text": "Photo: Pedro Heshike for Galaxy Con. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). [Ian McDiarmid (53614482637).jpg](https://commons.wikimedia.org/wiki/File:Ian_McDiarmid_%2853614482637%29.jpg). JPEG resized and recompressed."
+        }
+      ],
+      "title": "Balding man with glasses holding a microphone"
+    },
+    {
+      "id": "portrait-billy-dee-williams",
+      "category": "behind-the-scenes",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/portrait-billy-dee-williams.jpg",
+          "alt": "Smiling man with a mustache speaking into a microphone."
+        },
+        {
+          "type": "text",
+          "text": "Which character did this actor first play in The Empire Strikes Back?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Lando Calrissian**\n\nBilly Dee Williams portrayed Lando in the original trilogy."
+        },
+        {
+          "type": "text",
+          "text": "Photo: Gage Skidmore. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). [Billy Dee Williams by Gage Skidmore.jpg](https://commons.wikimedia.org/wiki/File:Billy_Dee_Williams_by_Gage_Skidmore.jpg). JPEG resized and recompressed."
+        }
+      ],
+      "title": "Smiling man with a mustache speaking into a microphone"
+    },
+    {
+      "id": "portrait-christopher-lee",
+      "category": "behind-the-scenes",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/portrait-christopher-lee.jpg",
+          "alt": "White-haired man with a beard wearing a coat and bow tie."
+        },
+        {
+          "type": "text",
+          "text": "Which Sith Lord did this actor portray in Attack of the Clones?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Count Dooku (Darth Tyranus)**\n\nChristopher Lee returned to the role in Revenge of the Sith."
+        },
+        {
+          "type": "text",
+          "text": "Photo: Avda. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). [Christopher Lee at the Berlin International Film Festival 2013.jpg](https://commons.wikimedia.org/wiki/File:Christopher_Lee_at_the_Berlin_International_Film_Festival_2013.jpg). JPEG recompressed."
+        }
+      ],
+      "title": "White-haired man with a beard wearing a coat and bow tie"
+    },
+    {
+      "id": "image-mark-hamill",
+      "category": "behind-the-scenes",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/image-mark-hamill.jpg",
+          "alt": "Man with short gray-brown hair and a beard wearing a dark jacket."
+        },
+        {
+          "type": "text",
+          "text": "Which original-trilogy actor is pictured?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Mark Hamill**\n\nHe played Luke Skywalker."
+        },
+        {
+          "type": "text",
+          "text": "Photo: Gage Skidmore. [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). [Source photograph](https://commons.wikimedia.org/wiki/File:Mark_Hamill_%2848419236062%29_Cropped.jpg). Unchanged cropped JPEG as published on Commons."
+        }
+      ],
+      "title": "Man with short gray-brown hair and a beard wearing a dark jacket"
+    },
+    {
+      "id": "image-carrie-fisher",
+      "category": "behind-the-scenes",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/image-carrie-fisher.jpg",
+          "alt": "Woman with swept-back brown hair wearing a dark blue jacket."
+        },
+        {
+          "type": "text",
+          "text": "Which original-trilogy actor is pictured?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Carrie Fisher**\n\nShe played Princess Leia."
+        },
+        {
+          "type": "text",
+          "text": "Photo: Riccardo Ghilardi. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). [Source photograph](https://commons.wikimedia.org/wiki/File%3ACarrie_Fisher_2013_cropped_retouched.jpg). Unchanged original JPEG as published on Commons."
+        }
+      ],
+      "title": "Woman with swept-back brown hair wearing a dark blue jacket"
+    },
+    {
+      "id": "image-harrison-ford",
+      "category": "behind-the-scenes",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/image-harrison-ford.jpg",
+          "alt": "Gray-haired man in a black dinner jacket and bow tie."
+        },
+        {
+          "type": "text",
+          "text": "Which original-trilogy actor is pictured?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Harrison Ford**\n\nHe played Han Solo."
+        },
+        {
+          "type": "text",
+          "text": "Photo: Gage Skidmore. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). [Source photograph](https://commons.wikimedia.org/wiki/File:Harrison_Ford_by_Gage_Skidmore_2.jpg). JPEG resized."
+        }
+      ],
+      "title": "Gray-haired man in a black dinner jacket and bow tie"
+    },
+    {
+      "id": "image-alec-guinness",
+      "category": "behind-the-scenes",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/image-alec-guinness.jpg",
+          "alt": "Color portrait of a balding man in a dark suit and patterned tie."
+        },
+        {
+          "type": "text",
+          "text": "Which original-trilogy actor is pictured?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Alec Guinness**\n\nThe original trilogy introduces him as the older Jedi mentor."
+        },
+        {
+          "type": "text",
+          "text": "Photo: Allan Warren. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Source photograph](https://commons.wikimedia.org/wiki/File%3ASir_Alec_Guiness.png). Converted from PNG to JPEG."
+        }
+      ],
+      "title": "Color portrait of a balding man in a dark suit and patterned tie"
+    },
+    {
+      "id": "image-anthony-daniels",
+      "category": "behind-the-scenes",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/image-anthony-daniels.jpg",
+          "alt": "Smiling man with gray hair against a light background."
+        },
+        {
+          "type": "text",
+          "text": "Which original-trilogy actor is pictured?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Anthony Daniels**\n\nHe appears as the protocol droid in the original film."
+        },
+        {
+          "type": "text",
+          "text": "Photo: Major Nelson. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). [Source photograph](https://commons.wikimedia.org/wiki/File%3AAnthony_Daniels_2011.jpg). Unchanged original JPEG."
+        }
+      ],
+      "title": "Smiling man with gray hair against a light background"
+    },
+    {
+      "id": "image-peter-mayhew",
+      "category": "behind-the-scenes",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/image-peter-mayhew.jpg",
+          "alt": "Long-haired man wearing glasses, sitting onstage and speaking into a microphone."
+        },
+        {
+          "type": "text",
+          "text": "Which original-trilogy actor is pictured?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Peter Mayhew**\n\nMayhew played the Wookiee in the original film."
+        },
+        {
+          "type": "text",
+          "text": "Photo: Super Festivals. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). [Source photograph](https://commons.wikimedia.org/wiki/File%3AFSC2015_-_Peter_Mayhew_13.jpg). JPEG resized."
+        }
+      ],
+      "title": "Long-haired man wearing glasses, sitting onstage and speaking into a microphone"
+    }
+  ]
+}

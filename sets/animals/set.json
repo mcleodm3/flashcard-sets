@@ -1,0 +1,723 @@
+{
+  "schemaVersion": 1,
+  "id": "f9939c8e-4213-5ba6-9752-2f84bdf5d4ef",
+  "contentVersion": 3,
+  "title": "Name That Animal",
+  "description": "Identify animals from photographs and discover a fact about each.",
+  "language": "en",
+  "reversible": false,
+  "categories": [
+    {
+      "id": "mammals",
+      "title": "Mammals"
+    },
+    {
+      "id": "birds",
+      "title": "Birds"
+    },
+    {
+      "id": "reptiles-and-amphibians",
+      "title": "Reptiles and Amphibians"
+    },
+    {
+      "id": "marine-life",
+      "title": "Marine Life"
+    },
+    {
+      "id": "invertebrates",
+      "title": "Invertebrates"
+    }
+  ],
+  "cards": [
+    {
+      "id": "red-panda",
+      "category": "mammals",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/red-panda.jpg",
+          "alt": "Reddish furry mammal with white facial markings among tree branches."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Red panda**\n\nDespite a similar name and diet, red pandas are not close relatives of giant pandas."
+        },
+        {
+          "type": "text",
+          "text": "Photo: iNaturalist contributor. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source photograph](https://www.inaturalist.org/photos/523438207). JPEG resized and recompressed."
+        }
+      ],
+      "title": "Reddish furry mammal with white facial markings among tree branches"
+    },
+    {
+      "id": "okapi",
+      "category": "mammals",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/okapi.jpg",
+          "alt": "Dark brown hoofed mammal with large ears, pale face and striped upper legs."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Okapi**\n\nAn okapi is related to the giraffe, even though its leg stripes resemble a zebra's."
+        },
+        {
+          "type": "text",
+          "text": "Photo: Trisha Shears from Louisville, Kentucky, United States. [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). [Source photograph](https://commons.wikimedia.org/wiki/File%3AOkapi001.jpg). Unchanged original JPEG."
+        }
+      ],
+      "title": "Dark brown hoofed mammal with large ears, pale face and striped upper legs"
+    },
+    {
+      "id": "giraffe",
+      "category": "mammals",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/giraffe.jpg",
+          "alt": "Tall mammal with a long neck and brown polygonal patches, standing in a fenced enclosure."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Giraffe**\n\nA giraffe's back legs can look shorter than its front legs, but they are roughly the same length."
+        },
+        {
+          "type": "text",
+          "text": "Photo: Michael Neel from Knoxville, TN, USA. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). [Source photograph](https://commons.wikimedia.org/wiki/File%3AGiraffe_%28201352765%29.jpg). JPEG resized and recompressed."
+        }
+      ],
+      "title": "Tall mammal with a long neck and brown polygonal patches, standing in a fenced enclosure"
+    },
+    {
+      "id": "cheetah",
+      "category": "mammals",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/cheetah.jpg",
+          "alt": "Spotted cat resting on rocky ground, with dark markings beneath its eyes."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Cheetah**\n\nCheetahs are the fastest land mammals."
+        },
+        {
+          "type": "text",
+          "text": "Photo: Karim Haddad. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Source photograph](https://www.inaturalist.org/photos/58544633). JPEG resized and recompressed."
+        }
+      ],
+      "title": "Spotted cat resting on rocky ground, with dark markings beneath its eyes"
+    },
+    {
+      "id": "african-elephant",
+      "category": "mammals",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/african-elephant.jpg",
+          "alt": "Large gray mammal with broad ears, curved trunk and tusks, walking in grassland."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**African elephant**\n\nAfrican elephants use their flexible trunks and have exceptionally large ears."
+        },
+        {
+          "type": "text",
+          "text": "Photo: Hobbyfotowiki. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source photograph](https://commons.wikimedia.org/wiki/File%3AAfrican_bush_elephant_%28Loxodonta_africana%29%2C_Masai_Mara.jpg). JPEG resized and recompressed."
+        }
+      ],
+      "title": "Large gray mammal with broad ears, curved trunk and tusks, walking in grassland"
+    },
+    {
+      "id": "sloth",
+      "category": "mammals",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/sloth.jpg",
+          "alt": "Shaggy gray mammal with curved claws clinging to a tree branch."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Sloth**\n\nAncient relatives of today's sloths included enormous ground-dwelling animals."
+        },
+        {
+          "type": "text",
+          "text": "Photo: Charles J. Sharp. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). [Source photograph](https://commons.wikimedia.org/wiki/File%3AThree_toed_sloth_Osa.JPG). JPEG resized and recompressed."
+        }
+      ],
+      "title": "Shaggy gray mammal with curved claws clinging to a tree branch"
+    },
+    {
+      "id": "meerkat",
+      "category": "mammals",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/meerkat.jpg",
+          "alt": "Three small tan mammals standing upright with dark patches around their eyes."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Meerkat**\n\nMeerkats are members of the mongoose family and live in social groups."
+        },
+        {
+          "type": "text",
+          "text": "Photo: Peter Archdale. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Source photograph](https://www.inaturalist.org/photos/10943972). JPEG resized and recompressed."
+        }
+      ],
+      "title": "Three small tan mammals standing upright with dark patches around their eyes"
+    },
+    {
+      "id": "koala",
+      "category": "mammals",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/koala.jpg",
+          "alt": "Gray furry mammal with round ears sitting in a tree with its young."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Koala**\n\nAlthough it resembles a teddy bear, a koala is not a bear."
+        },
+        {
+          "type": "text",
+          "text": "Photo: iNaturalist contributor. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source photograph](https://www.inaturalist.org/photos/334142508). JPEG resized and recompressed."
+        }
+      ],
+      "title": "Gray furry mammal with round ears sitting in a tree with its young"
+    },
+    {
+      "id": "kiwi",
+      "category": "birds",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/kiwi.jpg",
+          "alt": "Round brown bird with a long narrow bill and sturdy feet."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Kiwi**\n\nThese flightless birds are native to New Zealand."
+        },
+        {
+          "type": "text",
+          "text": "Photo: The.Rohit. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). [Apteryx mantelli -Rotorua, North Island, New Zealand-8a.jpg](https://commons.wikimedia.org/wiki/File:Apteryx_mantelli_-Rotorua,_North_Island,_New_Zealand-8a.jpg). JPEG resized and recompressed."
+        }
+      ],
+      "title": "Round brown bird with a long narrow bill and sturdy feet"
+    },
+    {
+      "id": "flamingo",
+      "category": "birds",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/flamingo.jpg",
+          "alt": "Pink-and-white long-legged birds wading in shallow water."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Flamingo**\n\nFlamingos gather in groups that can number in the hundreds of thousands or more."
+        },
+        {
+          "type": "text",
+          "text": "Photo: SteveM4560. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Source photograph](https://www.inaturalist.org/photos/565765124). JPEG resized and recompressed."
+        }
+      ],
+      "title": "Pink-and-white long-legged birds wading in shallow water"
+    },
+    {
+      "id": "ostrich",
+      "category": "birds",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/ostrich.jpg",
+          "alt": "Large black bird with very long legs and neck bending toward the ground."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Ostrich**\n\nThe common ostrich is the world's tallest living bird."
+        },
+        {
+          "type": "text",
+          "text": "Photo: iNaturalist contributor. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source photograph](https://www.inaturalist.org/photos/97591380). JPEG resized and recompressed."
+        }
+      ],
+      "title": "Large black bird with very long legs and neck bending toward the ground"
+    },
+    {
+      "id": "cassowary",
+      "category": "birds",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/cassowary.jpg",
+          "alt": "Black bird with a blue neck, red skin and a helmet-like structure on its head."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Cassowary**\n\nThe dense feathers of cassowaries help protect them as they move through rainforest vegetation."
+        },
+        {
+          "type": "text",
+          "text": "Photo: Oscar Dove. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Source photograph](https://www.inaturalist.org/photos/346814440). JPEG resized and recompressed."
+        }
+      ],
+      "title": "Black bird with a blue neck, red skin and a helmet-like structure on its head"
+    },
+    {
+      "id": "penguin",
+      "category": "birds",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/penguin.jpg",
+          "alt": "Large colony of black-and-white birds with orange and yellow markings."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Penguin**\n\nPenguins cannot fly through the air but are adapted to life in the ocean."
+        },
+        {
+          "type": "text",
+          "text": "Photo: iNaturalist contributor. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source photograph](https://www.inaturalist.org/photos/181352508). JPEG resized and recompressed."
+        }
+      ],
+      "title": "Large colony of black-and-white birds with orange and yellow markings"
+    },
+    {
+      "id": "puffin",
+      "category": "birds",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/puffin.jpg",
+          "alt": "Small black-and-white seabird swimming, with a colorful triangular bill."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Puffin**\n\nPuffins nest on islands in northern oceans and have conspicuous colorful bills during breeding season."
+        },
+        {
+          "type": "text",
+          "text": "Photo: iNaturalist contributor. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source photograph](https://www.inaturalist.org/photos/395079186). JPEG resized and recompressed."
+        }
+      ],
+      "title": "Small black-and-white seabird swimming, with a colorful triangular bill"
+    },
+    {
+      "id": "axolotl",
+      "category": "reptiles-and-amphibians",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/axolotl.jpg",
+          "alt": "Pale aquatic salamander with feathery external gills in a blue-lit tank."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Axolotl**\n\nAxolotls keep features such as their external gills into adulthood."
+        },
+        {
+          "type": "text",
+          "text": "Photo: iNaturalist contributor. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source photograph](https://www.inaturalist.org/photos/519889120). JPEG resized and recompressed."
+        }
+      ],
+      "title": "Pale aquatic salamander with feathery external gills in a blue-lit tank"
+    },
+    {
+      "id": "komodo-dragon",
+      "category": "reptiles-and-amphibians",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/komodo-dragon.jpg",
+          "alt": "Large stocky gray-brown lizard walking across bare ground."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Komodo dragon**\n\nKomodo dragons are the largest living lizards."
+        },
+        {
+          "type": "text",
+          "text": "Photo: iNaturalist contributor. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source photograph](https://www.inaturalist.org/photos/414069518). JPEG resized and recompressed."
+        }
+      ],
+      "title": "Large stocky gray-brown lizard walking across bare ground"
+    },
+    {
+      "id": "tortoise",
+      "category": "reptiles-and-amphibians",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/tortoise.jpg",
+          "alt": "Large domed-shelled reptile with sturdy scaly legs on land."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Tortoise**\n\nTortoises are reptiles within the broader group that includes turtles."
+        },
+        {
+          "type": "text",
+          "text": "Photo: Lieutenant Elizabeth Crapo, NOAA Corps.. Public domain (NOAA official duties). [Galapagos Tortoise.jpg](https://commons.wikimedia.org/wiki/File%3AGalapagos_Tortoise.jpg). JPEG resized and recompressed."
+        }
+      ],
+      "title": "Large domed-shelled reptile with sturdy scaly legs on land"
+    },
+    {
+      "id": "chameleon",
+      "category": "reptiles-and-amphibians",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/chameleon.jpg",
+          "alt": "Green lizard with protruding eyes gripping a person's wrist."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Chameleon**\n\nChameleons can move their eyes independently of one another."
+        },
+        {
+          "type": "text",
+          "text": "Photo: iNaturalist contributor. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source photograph](https://www.inaturalist.org/photos/729922385). JPEG resized and recompressed."
+        }
+      ],
+      "title": "Green lizard with protruding eyes gripping a person's wrist"
+    },
+    {
+      "id": "poison-frog",
+      "category": "reptiles-and-amphibians",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/poison-frog.jpg",
+          "alt": "Small bright turquoise and black frog perched on wood."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Poison dart frog**\n\nOnly a few species, in the genus Phyllobates, are documented as a source of blowgun dart poison."
+        },
+        {
+          "type": "text",
+          "text": "Photo: snail_hiker. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Source photograph](https://www.inaturalist.org/photos/203695198). JPEG resized and recompressed."
+        }
+      ],
+      "title": "Small bright turquoise and black frog perched on wood"
+    },
+    {
+      "id": "alligator",
+      "category": "reptiles-and-amphibians",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/alligator.jpg",
+          "alt": "Large armored aquatic reptile with a broad snout carrying young on its back."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**American alligator**\n\nAmerican alligators have a broad rounded snout and a heavily armored body."
+        },
+        {
+          "type": "text",
+          "text": "Photo: iNaturalist contributor. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source photograph](https://www.inaturalist.org/photos/113744549). JPEG resized and recompressed."
+        }
+      ],
+      "title": "Large armored aquatic reptile with a broad snout carrying young on its back"
+    },
+    {
+      "id": "manta-ray",
+      "category": "marine-life",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/manta-ray.jpg",
+          "alt": "Broad black fish with wing-like fins swimming above the seafloor."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Manta ray**\n\nManta rays are related to sharks."
+        },
+        {
+          "type": "text",
+          "text": "Photo: R Vasconcellos. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Source photograph](https://www.inaturalist.org/photos/598829381). JPEG resized and recompressed."
+        }
+      ],
+      "title": "Broad black fish with wing-like fins swimming above the seafloor"
+    },
+    {
+      "id": "seahorse",
+      "category": "marine-life",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/seahorse.jpg",
+          "alt": "Upright mottled brown fish with a horse-like head clinging near a branch."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Seahorse**\n\nMale seahorses carry developing embryos in a brood pouch and give birth."
+        },
+        {
+          "type": "text",
+          "text": "Photo: Falk Viczian Solarboot-Projekte gGmbH. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Source photograph](https://www.inaturalist.org/photos/454639275). JPEG resized and recompressed."
+        }
+      ],
+      "title": "Upright mottled brown fish with a horse-like head clinging near a branch"
+    },
+    {
+      "id": "sea-turtle",
+      "category": "marine-life",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/sea-turtle.jpg",
+          "alt": "Shelled marine reptile seen from above with four flippers extended."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Sea turtle**\n\nSea turtles have streamlined shells and flippers for swimming in the ocean."
+        },
+        {
+          "type": "text",
+          "text": "Photo: nbasargin. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Source photograph](https://www.inaturalist.org/photos/608610047). JPEG resized and recompressed."
+        }
+      ],
+      "title": "Shelled marine reptile seen from above with four flippers extended"
+    },
+    {
+      "id": "octopus",
+      "category": "marine-life",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/octopus.jpg",
+          "alt": "Mottled soft-bodied marine animal with multiple arms camouflaged against rocks."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Octopus**\n\nAn octopus uses the suckers on its arms to explore its surroundings."
+        },
+        {
+          "type": "text",
+          "text": "Photo: Yves Bas. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Source photograph](https://www.inaturalist.org/photos/320909144). JPEG resized and recompressed."
+        }
+      ],
+      "title": "Mottled soft-bodied marine animal with multiple arms camouflaged against rocks"
+    },
+    {
+      "id": "jellyfish",
+      "category": "marine-life",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/jellyfish.jpg",
+          "alt": "Translucent bell-shaped marine animals floating underwater."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Jellyfish**\n\nJellyfish bodies are composed almost entirely of water."
+        },
+        {
+          "type": "text",
+          "text": "Photo: iNaturalist contributor. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source photograph](https://www.inaturalist.org/photos/305558239). JPEG resized and recompressed."
+        }
+      ],
+      "title": "Translucent bell-shaped marine animals floating underwater"
+    },
+    {
+      "id": "lobster",
+      "category": "marine-life",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/lobster.jpg",
+          "alt": "Mottled marine crustacean with large claws and long antennae on the seafloor."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**American lobster**\n\nAmerican lobsters have prominent claws, unlike spiny lobsters."
+        },
+        {
+          "type": "text",
+          "text": "Photo: Roger Rittmaster. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Source photograph](https://www.inaturalist.org/photos/75691769). JPEG resized and recompressed."
+        }
+      ],
+      "title": "Mottled marine crustacean with large claws and long antennae on the seafloor"
+    },
+    {
+      "id": "monarch-butterfly",
+      "category": "invertebrates",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/monarch-butterfly.jpg",
+          "alt": "Cluster of orange and black butterflies among green leaves."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Monarch butterfly**\n\nMonarch butterflies are associated with milkweed plants, which support their caterpillars."
+        },
+        {
+          "type": "text",
+          "text": "Photo: iNaturalist contributor. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source photograph](https://www.inaturalist.org/photos/169360078). JPEG resized and recompressed."
+        }
+      ],
+      "title": "Cluster of orange and black butterflies among green leaves"
+    },
+    {
+      "id": "scorpion",
+      "category": "invertebrates",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/scorpion.jpg",
+          "alt": "Black arachnid with large pincers and a curved segmented tail on sand."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Scorpion**\n\nScorpions are eight-legged arachnids rather than insects."
+        },
+        {
+          "type": "text",
+          "text": "Photo: George Chernilevsky. Public domain. [Pandinus imperator 2009 G1.jpg](https://commons.wikimedia.org/wiki/File:Pandinus_imperator_2009_G1.jpg). JPEG resized and recompressed."
+        }
+      ],
+      "title": "Black arachnid with large pincers and a curved segmented tail on sand"
+    },
+    {
+      "id": "tarantula",
+      "category": "invertebrates",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/tarantula.jpg",
+          "alt": "Large hairy spider with thick black and orange legs on a rock."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Tarantula**\n\nMany tarantulas have defensive hairs that they can flick from their abdomens."
+        },
+        {
+          "type": "text",
+          "text": "Photo: iNaturalist contributor. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source photograph](https://www.inaturalist.org/photos/223070926). JPEG resized and recompressed."
+        }
+      ],
+      "title": "Large hairy spider with thick black and orange legs on a rock"
+    },
+    {
+      "id": "leafcutter-ant",
+      "category": "invertebrates",
+      "assessable": true,
+      "front": [
+        {
+          "type": "image",
+          "path": "assets/leafcutter-ant.jpg",
+          "alt": "Small reddish insect carrying a green piece of leaf above its body."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "**Leafcutter ant**\n\nAnts live in social colonies; leafcutter ants are notable for carrying pieces of leaves."
+        },
+        {
+          "type": "text",
+          "text": "Photo: Sara Navarro. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Source photograph](https://www.inaturalist.org/photos/427608964). JPEG resized and recompressed."
+        }
+      ],
+      "title": "Small reddish insect carrying a green piece of leaf above its body"
+    }
+  ]
+}

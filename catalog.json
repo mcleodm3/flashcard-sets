@@ -3,6 +3,13 @@
   "title": "Flashcard Sets",
   "sets": [
     {
+      "id": "a937a22f-865f-54c4-a30a-1859446c8f26",
+      "title": "Star Wars Trivia",
+      "path": "sets/star-wars/set.json",
+      "description": "Trivia from Episodes I–VI and the making of the films. Includes text and visual identification cards.",
+      "cardCount": 60
+    },
+    {
       "id": "e6a9aeaf-ac83-5d91-90c2-f143251f8ce5",
       "title": "Conversation Starters",
       "path": "sets/conversation/set.json",
@@ -15,6 +22,13 @@
       "path": "sets/trivia/set.json",
       "description": "Family-friendly factual trivia with a mix of accessible and challenging questions.",
       "cardCount": 80
+    },
+    {
+      "id": "f9939c8e-4213-5ba6-9752-2f84bdf5d4ef",
+      "title": "Name That Animal",
+      "path": "sets/animals/set.json",
+      "description": "Identify animals from photographs and discover a fact about each.",
+      "cardCount": 30
     },
     {
       "id": "a25ee73d-2acf-512d-a9f3-3faacb5acfa9",

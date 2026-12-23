@@ -10,7 +10,7 @@ https://github.com/mcleodm3/flashcard-sets
 
 When catalog import is available in the app, open Import, paste the repository URL and choose the sets you want. Each set is imported and updated independently.
 
-The catalog contains reviewed, validated sets. Visual sets will be added when their image assets are complete.
+The catalog contains five onboarding sets and 290 cards, including 50 photograph-based cards. View each visual set's PHOTO_CREDITS.md for image sources and licenses.
 
 ## Repository structure
 
