@@ -1,5 +1,27 @@
 {
   "schemaVersion": 1,
   "title": "Flashcard Sets",
-  "sets": []
+  "sets": [
+    {
+      "id": "e6a9aeaf-ac83-5d91-90c2-f143251f8ce5",
+      "title": "Conversation Starters",
+      "path": "sets/conversation/set.json",
+      "description": "Questions for friends, families and new acquaintances. No right or wrong answers.",
+      "cardCount": 60
+    },
+    {
+      "id": "4c8a4905-79ae-5dd6-b718-6cab0e4d4419",
+      "title": "General Knowledge Trivia",
+      "path": "sets/trivia/set.json",
+      "description": "Family-friendly factual trivia with a mix of accessible and challenging questions.",
+      "cardCount": 80
+    },
+    {
+      "id": "a25ee73d-2acf-512d-a9f3-3faacb5acfa9",
+      "title": "Countries and Capitals",
+      "path": "sets/capitals/set.json",
+      "description": "Practice 60 countries and their capitals in either direction. Select a geographic region or study the full set.",
+      "cardCount": 60
+    }
+  ]
 }
