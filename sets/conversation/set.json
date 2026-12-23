@@ -1,0 +1,697 @@
+{
+  "schemaVersion": 1,
+  "id": "e6a9aeaf-ac83-5d91-90c2-f143251f8ce5",
+  "contentVersion": 2,
+  "title": "Conversation Starters",
+  "description": "Questions for friends, families and new acquaintances. No right or wrong answers.",
+  "language": "en",
+  "reversible": false,
+  "categories": [
+    {
+      "id": "getting-to-know-you",
+      "title": "Getting to Know You"
+    },
+    {
+      "id": "favorites",
+      "title": "Favorites"
+    },
+    {
+      "id": "memories",
+      "title": "Memories"
+    },
+    {
+      "id": "travel-and-adventure",
+      "title": "Travel and Adventure"
+    },
+    {
+      "id": "what-if",
+      "title": "What If?"
+    },
+    {
+      "id": "would-you-rather",
+      "title": "Would You Rather?"
+    }
+  ],
+  "cards": [
+    {
+      "id": "what-is-something-you-could-happily-spend-an-entire-afternoon-doing",
+      "category": "getting-to-know-you",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "What is something you could happily spend an entire afternoon doing?"
+        }
+      ]
+    },
+    {
+      "id": "what-is-a-skill-you-would-enjoy-learning-and-what-draws-you-to-it",
+      "category": "getting-to-know-you",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "What is a skill you would enjoy learning, and what draws you to it?"
+        }
+      ]
+    },
+    {
+      "id": "what-small-thing-reliably-makes-your-day-better",
+      "category": "getting-to-know-you",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "What small thing reliably makes your day better?"
+        }
+      ]
+    },
+    {
+      "id": "what-is-a-topic-you-enjoy-talking-about-that-might-surprise-someone",
+      "category": "getting-to-know-you",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "What is a topic you enjoy talking about that might surprise someone?"
+        }
+      ]
+    },
+    {
+      "id": "what-does-your-ideal-saturday-look-like",
+      "category": "getting-to-know-you",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "What does your ideal Saturday look like?"
+        }
+      ]
+    },
+    {
+      "id": "what-is-something-you-have-changed-your-mind-about-recently",
+      "category": "getting-to-know-you",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "What is something you have changed your mind about recently?"
+        }
+      ]
+    },
+    {
+      "id": "what-is-a-simple-habit-or-tradition-you-look-forward-to",
+      "category": "getting-to-know-you",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "What is a simple habit or tradition you look forward to?"
+        }
+      ]
+    },
+    {
+      "id": "what-is-something-you-find-much-easier-to-enjoy-now-than-you-used-to",
+      "category": "getting-to-know-you",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "What is something you enjoy more now than you used to?"
+        }
+      ]
+    },
+    {
+      "id": "what-kind-of-problem-do-you-enjoy-solving",
+      "category": "getting-to-know-you",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "What kind of problem do you enjoy solving?"
+        }
+      ]
+    },
+    {
+      "id": "what-is-something-you-would-like-people-to-ask-you-about-more-often",
+      "category": "getting-to-know-you",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "What is something you would like people to ask you about more often?"
+        }
+      ]
+    },
+    {
+      "id": "what-meal-would-you-choose-to-share-with-someone-visiting-your-hometown",
+      "category": "favorites",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "What meal would you choose to share with someone visiting your hometown?"
+        }
+      ]
+    },
+    {
+      "id": "what-book-movie-or-show-would-you-recommend-to-someone-who-likes-a-good-adventure",
+      "category": "favorites",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "What book, movie or show would you recommend to someone who likes a good adventure?"
+        }
+      ]
+    },
+    {
+      "id": "what-is-a-song-that-always-puts-you-in-a-good-mood",
+      "category": "favorites",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "What is a song that always puts you in a good mood?"
+        }
+      ]
+    },
+    {
+      "id": "what-is-your-favorite-way-to-spend-a-rainy-day",
+      "category": "favorites",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "What is your favorite way to spend a rainy day?"
+        }
+      ]
+    },
+    {
+      "id": "what-is-your-favorite-season-and-what-do-you-like-about-it",
+      "category": "favorites",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "What is your favorite season, and what do you like about it?"
+        }
+      ]
+    },
+    {
+      "id": "what-is-a-game-you-have-enjoyed-playing-with-others",
+      "category": "favorites",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "What is a game you have enjoyed playing with others?"
+        }
+      ]
+    },
+    {
+      "id": "what-place-do-you-especially-like-visiting-again-and-again",
+      "category": "favorites",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "What place do you especially like visiting again and again?"
+        }
+      ]
+    },
+    {
+      "id": "what-is-a-dessert-you-would-pick-if-you-could-have-any-dessert-right-now",
+      "category": "favorites",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "What is a dessert you would pick if you could have any dessert right now?"
+        }
+      ]
+    },
+    {
+      "id": "what-smell-reminds-you-of-something-pleasant",
+      "category": "favorites",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "What smell reminds you of something pleasant?"
+        }
+      ]
+    },
+    {
+      "id": "what-is-your-favorite-thing-to-do-outdoors",
+      "category": "favorites",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "What is your favorite thing to do outdoors?"
+        }
+      ]
+    },
+    {
+      "id": "what-is-a-favorite-memory-of-a-school-day-or-learning-something-new",
+      "category": "memories",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "What is a favorite memory of a school day or learning something new?"
+        }
+      ]
+    },
+    {
+      "id": "what-is-a-fun-outing-that-turned-out-better-than-you-expected",
+      "category": "memories",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "What is a fun outing that turned out better than you expected?"
+        }
+      ]
+    },
+    {
+      "id": "what-is-a-meal-you-remember-particularly-well",
+      "category": "memories",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "What is a meal you remember particularly well?"
+        }
+      ]
+    },
+    {
+      "id": "what-was-a-hobby-you-enjoyed-when-you-were-younger",
+      "category": "memories",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "What was a hobby you enjoyed when you were younger?"
+        }
+      ]
+    },
+    {
+      "id": "what-is-a-funny-misunderstanding-you-can-laugh-about-now",
+      "category": "memories",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "What is a funny misunderstanding you can laugh about now?"
+        }
+      ]
+    },
+    {
+      "id": "what-is-a-memorable-gift-you-have-given-or-received",
+      "category": "memories",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "What is a memorable gift you have given or received?"
+        }
+      ]
+    },
+    {
+      "id": "what-is-a-time-when-someone-taught-you-something-useful",
+      "category": "memories",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "What is a time when someone taught you something useful?"
+        }
+      ]
+    },
+    {
+      "id": "what-is-a-place-from-your-childhood-you-would-enjoy-seeing-again",
+      "category": "memories",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "What is a place from your childhood you would enjoy seeing again?"
+        }
+      ]
+    },
+    {
+      "id": "what-is-a-small-accomplishment-you-were-proud-of",
+      "category": "memories",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "What is a small accomplishment you were proud of?"
+        }
+      ]
+    },
+    {
+      "id": "what-is-a-tradition-you-remember-fondly",
+      "category": "memories",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "What is a tradition you remember fondly?"
+        }
+      ]
+    },
+    {
+      "id": "what-place-would-you-love-to-visit-for-the-first-time-and-why",
+      "category": "travel-and-adventure",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "What place would you love to visit for the first time, and why?"
+        }
+      ]
+    },
+    {
+      "id": "what-is-the-most-interesting-thing-you-have-seen-in-a-museum",
+      "category": "travel-and-adventure",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "What is the most interesting thing you have seen in a museum?"
+        }
+      ]
+    },
+    {
+      "id": "if-you-could-spend-a-day-exploring-any-city-which-would-you-choose",
+      "category": "travel-and-adventure",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "If you could spend a day exploring any city, which would you choose?"
+        }
+      ]
+    },
+    {
+      "id": "what-would-you-pack-for-an-ideal-picnic-in-a-beautiful-place",
+      "category": "travel-and-adventure",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "What would you pack for an ideal picnic in a beautiful place?"
+        }
+      ]
+    },
+    {
+      "id": "which-landscape-would-you-most-like-to-see-mountains-forests-deserts-or-the-coast",
+      "category": "travel-and-adventure",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "Which landscape would you most like to see: mountains, forests, deserts or the coast?"
+        }
+      ]
+    },
+    {
+      "id": "what-is-a-local-attraction-you-think-deserves-more-attention",
+      "category": "travel-and-adventure",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "What is a local attraction you think deserves more attention?"
+        }
+      ]
+    },
+    {
+      "id": "what-would-be-your-ideal-way-to-explore-a-new-place",
+      "category": "travel-and-adventure",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "What would be your ideal way to explore a new place?"
+        }
+      ]
+    },
+    {
+      "id": "what-would-you-like-to-see-in-a-national-park",
+      "category": "travel-and-adventure",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "What would you like to see in a national park?"
+        }
+      ]
+    },
+    {
+      "id": "what-is-a-food-you-would-travel-to-try",
+      "category": "travel-and-adventure",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "What is a food you would travel to try?"
+        }
+      ]
+    },
+    {
+      "id": "what-is-an-adventure-you-could-have-close-to-home",
+      "category": "travel-and-adventure",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "What is an adventure you could have close to home?"
+        }
+      ]
+    },
+    {
+      "id": "if-you-could-design-a-new-holiday-what-would-people-celebrate",
+      "category": "what-if",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "If you could design a new holiday, what would people celebrate?"
+        }
+      ]
+    },
+    {
+      "id": "if-you-could-learn-one-new-language-instantly-which-would-you-choose-and-why",
+      "category": "what-if",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "If you could learn one new language instantly, which would you choose and why?"
+        }
+      ]
+    },
+    {
+      "id": "if-you-could-spend-a-day-in-any-period-of-history-as-an-observer-where-would-you-go",
+      "category": "what-if",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "If you could spend a day in any period of history as an observer, where would you go?"
+        }
+      ]
+    },
+    {
+      "id": "if-you-could-open-a-small-museum-what-would-it-be-about",
+      "category": "what-if",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "If you could open a small museum, what would it be about?"
+        }
+      ]
+    },
+    {
+      "id": "if-you-could-invent-something-that-made-an-everyday-task-easier-what-would-it-do",
+      "category": "what-if",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "If you could invent something that made an everyday task easier, what would it do?"
+        }
+      ]
+    },
+    {
+      "id": "if-you-could-have-a-conversation-with-any-fictional-character-who-would-it-be",
+      "category": "what-if",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "If you could have a conversation with any fictional character, who would it be?"
+        }
+      ]
+    },
+    {
+      "id": "if-you-could-build-your-perfect-reading-nook-what-would-it-look-like",
+      "category": "what-if",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "If you could build your perfect reading nook, what would it look like?"
+        }
+      ]
+    },
+    {
+      "id": "if-you-could-organize-a-festival-for-your-neighborhood-what-would-be-at-it",
+      "category": "what-if",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "If you could organize a festival for your neighborhood, what would be at it?"
+        }
+      ]
+    },
+    {
+      "id": "if-you-could-send-a-postcard-to-your-future-self-what-would-it-say",
+      "category": "what-if",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "If you could send a postcard to your future self, what would it say?"
+        }
+      ]
+    },
+    {
+      "id": "if-you-could-add-one-room-to-your-home-just-for-enjoyment-how-would-you-use-it",
+      "category": "what-if",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "If you could add one room to your home just for enjoyment, how would you use it?"
+        }
+      ]
+    },
+    {
+      "id": "would-you-rather-explore-a-beautiful-garden-or-a-fascinating-museum-for-an-afternoon-why",
+      "category": "would-you-rather",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "Would you rather explore a beautiful garden or a fascinating museum for an afternoon? Why?"
+        }
+      ]
+    },
+    {
+      "id": "would-you-rather-be-able-to-play-any-musical-instrument-or-speak-any-language",
+      "category": "would-you-rather",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "Would you rather be able to play any musical instrument or draw anything you can imagine?"
+        }
+      ]
+    },
+    {
+      "id": "would-you-rather-take-a-scenic-train-ride-or-a-relaxing-boat-trip",
+      "category": "would-you-rather",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "Would you rather take a scenic train ride or a relaxing boat trip?"
+        }
+      ]
+    },
+    {
+      "id": "would-you-rather-have-a-snow-day-or-a-warm-summer-evening-with-nowhere-to-be",
+      "category": "would-you-rather",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "Would you rather have a snow day or a warm summer evening with nowhere to be?"
+        }
+      ]
+    },
+    {
+      "id": "would-you-rather-make-your-own-film-or-write-your-own-book",
+      "category": "would-you-rather",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "Would you rather make your own film or write your own book?"
+        }
+      ]
+    },
+    {
+      "id": "would-you-rather-spend-a-day-learning-pottery-or-learning-to-bake-something-new",
+      "category": "would-you-rather",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "Would you rather spend a day learning pottery or learning to bake something new?"
+        }
+      ]
+    },
+    {
+      "id": "would-you-rather-visit-a-huge-aquarium-or-a-planetarium",
+      "category": "would-you-rather",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "Would you rather visit a huge aquarium or a planetarium?"
+        }
+      ]
+    },
+    {
+      "id": "would-you-rather-design-a-board-game-or-invent-a-new-sport",
+      "category": "would-you-rather",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "Would you rather design a board game or invent a new sport?"
+        }
+      ]
+    },
+    {
+      "id": "would-you-rather-live-next-to-a-wonderful-library-or-a-wonderful-park",
+      "category": "would-you-rather",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "Would you rather live next to a wonderful library or a wonderful park?"
+        }
+      ]
+    },
+    {
+      "id": "would-you-rather-explore-the-ocean-floor-in-a-safe-submarine-or-see-earth-from-space",
+      "category": "would-you-rather",
+      "assessable": false,
+      "front": [
+        {
+          "type": "text",
+          "text": "Would you rather explore the ocean floor in a safe submarine or see Earth from space?"
+        }
+      ]
+    }
+  ]
+}
