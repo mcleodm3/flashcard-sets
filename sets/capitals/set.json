@@ -1,0 +1,1057 @@
+{
+  "schemaVersion": 1,
+  "id": "a25ee73d-2acf-512d-a9f3-3faacb5acfa9",
+  "contentVersion": 1,
+  "title": "Countries and Capitals",
+  "description": "Practice 60 countries and their capitals in either direction. Select a geographic region or study the full set.",
+  "language": "en",
+  "reversible": true,
+  "categories": [
+    {
+      "id": "africa",
+      "title": "Africa"
+    },
+    {
+      "id": "asia",
+      "title": "Asia"
+    },
+    {
+      "id": "europe",
+      "title": "Europe"
+    },
+    {
+      "id": "north-america",
+      "title": "North America"
+    },
+    {
+      "id": "south-america",
+      "title": "South America"
+    },
+    {
+      "id": "oceania",
+      "title": "Oceania"
+    }
+  ],
+  "cards": [
+    {
+      "id": "egypt",
+      "category": "africa",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Egypt"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Cairo"
+        }
+      ]
+    },
+    {
+      "id": "kenya",
+      "category": "africa",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Kenya"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Nairobi"
+        }
+      ]
+    },
+    {
+      "id": "ghana",
+      "category": "africa",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Ghana"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Accra"
+        }
+      ]
+    },
+    {
+      "id": "nigeria",
+      "category": "africa",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Nigeria"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Abuja"
+        }
+      ]
+    },
+    {
+      "id": "morocco",
+      "category": "africa",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Morocco"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Rabat"
+        }
+      ]
+    },
+    {
+      "id": "ethiopia",
+      "category": "africa",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Ethiopia"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Addis Ababa"
+        }
+      ]
+    },
+    {
+      "id": "senegal",
+      "category": "africa",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Senegal"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Dakar"
+        }
+      ]
+    },
+    {
+      "id": "zambia",
+      "category": "africa",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Zambia"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Lusaka"
+        }
+      ]
+    },
+    {
+      "id": "uganda",
+      "category": "africa",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Uganda"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Kampala"
+        }
+      ]
+    },
+    {
+      "id": "botswana",
+      "category": "africa",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Botswana"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Gaborone"
+        }
+      ]
+    },
+    {
+      "id": "namibia",
+      "category": "africa",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Namibia"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Windhoek"
+        }
+      ]
+    },
+    {
+      "id": "rwanda",
+      "category": "africa",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Rwanda"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Kigali"
+        }
+      ]
+    },
+    {
+      "id": "japan",
+      "category": "asia",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Japan"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Tokyo"
+        }
+      ]
+    },
+    {
+      "id": "south-korea",
+      "category": "asia",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "South Korea"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Seoul"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "category": "asia",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "India"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "New Delhi"
+        }
+      ]
+    },
+    {
+      "id": "nepal",
+      "category": "asia",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Nepal"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Kathmandu"
+        }
+      ]
+    },
+    {
+      "id": "thailand",
+      "category": "asia",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Thailand"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Bangkok"
+        }
+      ]
+    },
+    {
+      "id": "vietnam",
+      "category": "asia",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Vietnam"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Hanoi"
+        }
+      ]
+    },
+    {
+      "id": "cambodia",
+      "category": "asia",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Cambodia"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Phnom Penh"
+        }
+      ]
+    },
+    {
+      "id": "mongolia",
+      "category": "asia",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Mongolia"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Ulaanbaatar"
+        }
+      ]
+    },
+    {
+      "id": "laos",
+      "category": "asia",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Laos"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Vientiane"
+        }
+      ]
+    },
+    {
+      "id": "philippines",
+      "category": "asia",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Philippines"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Manila"
+        }
+      ]
+    },
+    {
+      "id": "jordan",
+      "category": "asia",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Jordan"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Amman"
+        }
+      ]
+    },
+    {
+      "id": "oman",
+      "category": "asia",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Oman"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Muscat"
+        }
+      ]
+    },
+    {
+      "id": "united-kingdom",
+      "category": "europe",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "United Kingdom"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "London"
+        }
+      ]
+    },
+    {
+      "id": "france",
+      "category": "europe",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "France"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Paris"
+        }
+      ]
+    },
+    {
+      "id": "germany",
+      "category": "europe",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Germany"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Berlin"
+        }
+      ]
+    },
+    {
+      "id": "italy",
+      "category": "europe",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Italy"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Rome"
+        }
+      ]
+    },
+    {
+      "id": "spain",
+      "category": "europe",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Spain"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Madrid"
+        }
+      ]
+    },
+    {
+      "id": "portugal",
+      "category": "europe",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Portugal"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Lisbon"
+        }
+      ]
+    },
+    {
+      "id": "norway",
+      "category": "europe",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Norway"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Oslo"
+        }
+      ]
+    },
+    {
+      "id": "sweden",
+      "category": "europe",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Sweden"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Stockholm"
+        }
+      ]
+    },
+    {
+      "id": "finland",
+      "category": "europe",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Finland"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Helsinki"
+        }
+      ]
+    },
+    {
+      "id": "poland",
+      "category": "europe",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Poland"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Warsaw"
+        }
+      ]
+    },
+    {
+      "id": "greece",
+      "category": "europe",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Greece"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Athens"
+        }
+      ]
+    },
+    {
+      "id": "ireland",
+      "category": "europe",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Ireland"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Dublin"
+        }
+      ]
+    },
+    {
+      "id": "canada",
+      "category": "north-america",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Canada"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Ottawa"
+        }
+      ]
+    },
+    {
+      "id": "united-states",
+      "category": "north-america",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "United States"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Washington, D.C."
+        }
+      ]
+    },
+    {
+      "id": "mexico",
+      "category": "north-america",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Mexico"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Mexico City"
+        }
+      ]
+    },
+    {
+      "id": "guatemala",
+      "category": "north-america",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Guatemala"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Guatemala City"
+        }
+      ]
+    },
+    {
+      "id": "costa-rica",
+      "category": "north-america",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Costa Rica"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "San José"
+        }
+      ]
+    },
+    {
+      "id": "panama",
+      "category": "north-america",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Panama"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Panama City"
+        }
+      ]
+    },
+    {
+      "id": "jamaica",
+      "category": "north-america",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Jamaica"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Kingston"
+        }
+      ]
+    },
+    {
+      "id": "bahamas",
+      "category": "north-america",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Bahamas"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Nassau"
+        }
+      ]
+    },
+    {
+      "id": "argentina",
+      "category": "south-america",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Argentina"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Buenos Aires"
+        }
+      ]
+    },
+    {
+      "id": "brazil",
+      "category": "south-america",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Brazil"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Brasília"
+        }
+      ]
+    },
+    {
+      "id": "chile",
+      "category": "south-america",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Chile"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Santiago"
+        }
+      ]
+    },
+    {
+      "id": "colombia",
+      "category": "south-america",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Colombia"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Bogotá"
+        }
+      ]
+    },
+    {
+      "id": "peru",
+      "category": "south-america",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Peru"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Lima"
+        }
+      ]
+    },
+    {
+      "id": "ecuador",
+      "category": "south-america",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Ecuador"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Quito"
+        }
+      ]
+    },
+    {
+      "id": "uruguay",
+      "category": "south-america",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Uruguay"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Montevideo"
+        }
+      ]
+    },
+    {
+      "id": "paraguay",
+      "category": "south-america",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Paraguay"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Asunción"
+        }
+      ]
+    },
+    {
+      "id": "australia",
+      "category": "oceania",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Australia"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Canberra"
+        }
+      ]
+    },
+    {
+      "id": "new-zealand",
+      "category": "oceania",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "New Zealand"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Wellington"
+        }
+      ]
+    },
+    {
+      "id": "fiji",
+      "category": "oceania",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Fiji"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Suva"
+        }
+      ]
+    },
+    {
+      "id": "samoa",
+      "category": "oceania",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Samoa"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Apia"
+        }
+      ]
+    },
+    {
+      "id": "tonga",
+      "category": "oceania",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Tonga"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Nukuʻalofa"
+        }
+      ]
+    },
+    {
+      "id": "vanuatu",
+      "category": "oceania",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Vanuatu"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Port Vila"
+        }
+      ]
+    },
+    {
+      "id": "papua-new-guinea",
+      "category": "oceania",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Papua New Guinea"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Port Moresby"
+        }
+      ]
+    },
+    {
+      "id": "solomon-islands",
+      "category": "oceania",
+      "assessable": true,
+      "front": [
+        {
+          "type": "text",
+          "text": "Solomon Islands"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "text": "Honiara"
+        }
+      ]
+    }
+  ]
+}
