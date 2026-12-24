@@ -26,7 +26,7 @@ The root catalog lists the published sets by stable ID, title and manifest path.
 
 ## Authoring and updates
 
-See [AUTHORING_GUIDE.md](AUTHORING_GUIDE.md) for set structure, image rules, stable IDs, versioning and publishing.
+See [AUTHORING_GUIDE.md](AUTHORING_GUIDE.md) for set structure, image rules, stable IDs, versioning and publishing. The [draft content standard](CONTENT_STANDARD.md) includes the current card-picture recommendations.
 
 - Follow the draft card-set and publisher catalog standards used by the app.
 - Give each new set a unique UUID and use stable card IDs within it.

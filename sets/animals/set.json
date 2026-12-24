@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "f9939c8e-4213-5ba6-9752-2f84bdf5d4ef",
-  "contentVersion": 3,
+  "contentVersion": 4,
   "title": "Name That Animal",
   "description": "Identify animals from photographs and discover a fact about each.",
   "language": "en",
@@ -47,7 +47,7 @@
         },
         {
           "type": "text",
-          "text": "Photo: iNaturalist contributor. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source photograph](https://www.inaturalist.org/photos/523438207). JPEG resized and recompressed."
+          "text": "Photo: iNaturalist contributor. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source photograph](https://www.inaturalist.org/photos/523438207). JPEG resized and recompressed. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         }
       ],
       "title": "Reddish furry mammal with white facial markings among tree branches"
@@ -70,7 +70,7 @@
         },
         {
           "type": "text",
-          "text": "Photo: Trisha Shears from Louisville, Kentucky, United States. [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). [Source photograph](https://commons.wikimedia.org/wiki/File%3AOkapi001.jpg). Unchanged original JPEG."
+          "text": "Photo: Trisha Shears from Louisville, Kentucky, United States. [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). [Source photograph](https://commons.wikimedia.org/wiki/File%3AOkapi001.jpg). JPEG recompressed for whole-image presentation."
         }
       ],
       "title": "Dark brown hoofed mammal with large ears, pale face and striped upper legs"
@@ -83,7 +83,7 @@
         {
           "type": "image",
           "path": "assets/giraffe.jpg",
-          "alt": "Tall mammal with a long neck and brown polygonal patches, standing in a fenced enclosure."
+          "alt": "Mammal with a long neck and brown polygonal patches in a fenced enclosure."
         }
       ],
       "back": [
@@ -93,10 +93,10 @@
         },
         {
           "type": "text",
-          "text": "Photo: Michael Neel from Knoxville, TN, USA. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). [Source photograph](https://commons.wikimedia.org/wiki/File%3AGiraffe_%28201352765%29.jpg). JPEG resized and recompressed."
+          "text": "Photo: Michael Neel from Knoxville, TN, USA. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). [Source photograph](https://commons.wikimedia.org/wiki/File%3AGiraffe_%28201352765%29.jpg). JPEG resized and recompressed. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         }
       ],
-      "title": "Tall mammal with a long neck and brown polygonal patches, standing in a fenced enclosure"
+      "title": "Mammal with a long neck and brown polygonal patches in a fenced enclosure"
     },
     {
       "id": "cheetah",
@@ -116,7 +116,7 @@
         },
         {
           "type": "text",
-          "text": "Photo: Karim Haddad. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Source photograph](https://www.inaturalist.org/photos/58544633). JPEG resized and recompressed."
+          "text": "Photo: Karim Haddad. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Source photograph](https://www.inaturalist.org/photos/58544633). JPEG resized and recompressed. JPEG recompressed for whole-image presentation."
         }
       ],
       "title": "Spotted cat resting on rocky ground, with dark markings beneath its eyes"
@@ -129,7 +129,7 @@
         {
           "type": "image",
           "path": "assets/african-elephant.jpg",
-          "alt": "Large gray mammal with broad ears, curved trunk and tusks, walking in grassland."
+          "alt": "Gray mammal with a broad ear, curved trunk and tusks in grassland."
         }
       ],
       "back": [
@@ -139,10 +139,10 @@
         },
         {
           "type": "text",
-          "text": "Photo: Hobbyfotowiki. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source photograph](https://commons.wikimedia.org/wiki/File%3AAfrican_bush_elephant_%28Loxodonta_africana%29%2C_Masai_Mara.jpg). JPEG resized and recompressed."
+          "text": "Photo: Hobbyfotowiki. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source photograph](https://commons.wikimedia.org/wiki/File%3AAfrican_bush_elephant_%28Loxodonta_africana%29%2C_Masai_Mara.jpg). JPEG resized and recompressed. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         }
       ],
-      "title": "Large gray mammal with broad ears, curved trunk and tusks, walking in grassland"
+      "title": "Gray mammal with a broad ear, curved trunk and tusks in grassland"
     },
     {
       "id": "sloth",
@@ -162,7 +162,7 @@
         },
         {
           "type": "text",
-          "text": "Photo: Charles J. Sharp. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). [Source photograph](https://commons.wikimedia.org/wiki/File%3AThree_toed_sloth_Osa.JPG). JPEG resized and recompressed."
+          "text": "Photo: Charles J. Sharp. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). [Source photograph](https://commons.wikimedia.org/wiki/File%3AThree_toed_sloth_Osa.JPG). JPEG resized and recompressed. JPEG resized and recompressed for whole-image presentation."
         }
       ],
       "title": "Shaggy gray mammal with curved claws clinging to a tree branch"
@@ -175,7 +175,7 @@
         {
           "type": "image",
           "path": "assets/meerkat.jpg",
-          "alt": "Three small tan mammals standing upright with dark patches around their eyes."
+          "alt": "Small tan mammal standing upright with dark patches around its eyes."
         }
       ],
       "back": [
@@ -185,10 +185,10 @@
         },
         {
           "type": "text",
-          "text": "Photo: Peter Archdale. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Source photograph](https://www.inaturalist.org/photos/10943972). JPEG resized and recompressed."
+          "text": "Photo: Peter Archdale. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Source photograph](https://www.inaturalist.org/photos/10943972). JPEG resized and recompressed. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         }
       ],
-      "title": "Three small tan mammals standing upright with dark patches around their eyes"
+      "title": "Small tan mammal standing upright with dark patches around its eyes"
     },
     {
       "id": "koala",
@@ -208,7 +208,7 @@
         },
         {
           "type": "text",
-          "text": "Photo: iNaturalist contributor. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source photograph](https://www.inaturalist.org/photos/334142508). JPEG resized and recompressed."
+          "text": "Photo: iNaturalist contributor. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source photograph](https://www.inaturalist.org/photos/334142508). JPEG resized and recompressed. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         }
       ],
       "title": "Gray furry mammal with round ears sitting in a tree with its young"
@@ -231,7 +231,7 @@
         },
         {
           "type": "text",
-          "text": "Photo: The.Rohit. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). [Apteryx mantelli -Rotorua, North Island, New Zealand-8a.jpg](https://commons.wikimedia.org/wiki/File:Apteryx_mantelli_-Rotorua,_North_Island,_New_Zealand-8a.jpg). JPEG resized and recompressed."
+          "text": "Photo: The.Rohit. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). [Apteryx mantelli -Rotorua, North Island, New Zealand-8a.jpg](https://commons.wikimedia.org/wiki/File:Apteryx_mantelli_-Rotorua,_North_Island,_New_Zealand-8a.jpg). JPEG resized and recompressed. JPEG resized and recompressed for whole-image presentation."
         }
       ],
       "title": "Round brown bird with a long narrow bill and sturdy feet"
@@ -244,7 +244,7 @@
         {
           "type": "image",
           "path": "assets/flamingo.jpg",
-          "alt": "Pink-and-white long-legged birds wading in shallow water."
+          "alt": "Pink-and-white long-legged bird wading in shallow water."
         }
       ],
       "back": [
@@ -254,10 +254,10 @@
         },
         {
           "type": "text",
-          "text": "Photo: SteveM4560. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Source photograph](https://www.inaturalist.org/photos/565765124). JPEG resized and recompressed."
+          "text": "Photo: SteveM4560. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Source photograph](https://www.inaturalist.org/photos/565765124). JPEG resized and recompressed. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         }
       ],
-      "title": "Pink-and-white long-legged birds wading in shallow water"
+      "title": "Pink-and-white long-legged bird wading in shallow water"
     },
     {
       "id": "ostrich",
@@ -277,7 +277,7 @@
         },
         {
           "type": "text",
-          "text": "Photo: iNaturalist contributor. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source photograph](https://www.inaturalist.org/photos/97591380). JPEG resized and recompressed."
+          "text": "Photo: iNaturalist contributor. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source photograph](https://www.inaturalist.org/photos/97591380). JPEG resized and recompressed. JPEG resized and recompressed for whole-image presentation."
         }
       ],
       "title": "Large black bird with very long legs and neck bending toward the ground"
@@ -300,7 +300,7 @@
         },
         {
           "type": "text",
-          "text": "Photo: Oscar Dove. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Source photograph](https://www.inaturalist.org/photos/346814440). JPEG resized and recompressed."
+          "text": "Photo: Oscar Dove. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Source photograph](https://www.inaturalist.org/photos/346814440). JPEG resized and recompressed. JPEG resized and recompressed for whole-image presentation."
         }
       ],
       "title": "Black bird with a blue neck, red skin and a helmet-like structure on its head"
@@ -323,7 +323,7 @@
         },
         {
           "type": "text",
-          "text": "Photo: iNaturalist contributor. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source photograph](https://www.inaturalist.org/photos/181352508). JPEG resized and recompressed."
+          "text": "Photo: iNaturalist contributor. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source photograph](https://www.inaturalist.org/photos/181352508). JPEG resized and recompressed. JPEG recompressed for whole-image presentation."
         }
       ],
       "title": "Large colony of black-and-white birds with orange and yellow markings"
@@ -346,7 +346,7 @@
         },
         {
           "type": "text",
-          "text": "Photo: iNaturalist contributor. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source photograph](https://www.inaturalist.org/photos/395079186). JPEG resized and recompressed."
+          "text": "Photo: iNaturalist contributor. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source photograph](https://www.inaturalist.org/photos/395079186). JPEG resized and recompressed. JPEG recompressed for whole-image presentation."
         }
       ],
       "title": "Small black-and-white seabird swimming, with a colorful triangular bill"
@@ -369,7 +369,7 @@
         },
         {
           "type": "text",
-          "text": "Photo: iNaturalist contributor. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source photograph](https://www.inaturalist.org/photos/519889120). JPEG resized and recompressed."
+          "text": "Photo: iNaturalist contributor. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source photograph](https://www.inaturalist.org/photos/519889120). JPEG resized and recompressed. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         }
       ],
       "title": "Pale aquatic salamander with feathery external gills in a blue-lit tank"
@@ -392,7 +392,7 @@
         },
         {
           "type": "text",
-          "text": "Photo: iNaturalist contributor. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source photograph](https://www.inaturalist.org/photos/414069518). JPEG resized and recompressed."
+          "text": "Photo: iNaturalist contributor. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source photograph](https://www.inaturalist.org/photos/414069518). JPEG resized and recompressed. JPEG recompressed for whole-image presentation."
         }
       ],
       "title": "Large stocky gray-brown lizard walking across bare ground"
@@ -415,7 +415,7 @@
         },
         {
           "type": "text",
-          "text": "Photo: Lieutenant Elizabeth Crapo, NOAA Corps.. Public domain (NOAA official duties). [Galapagos Tortoise.jpg](https://commons.wikimedia.org/wiki/File%3AGalapagos_Tortoise.jpg). JPEG resized and recompressed."
+          "text": "Photo: Lieutenant Elizabeth Crapo, NOAA Corps.. Public domain (NOAA official duties). [Galapagos Tortoise.jpg](https://commons.wikimedia.org/wiki/File%3AGalapagos_Tortoise.jpg). JPEG resized and recompressed. Cropped upper edge and JPEG recompressed for whole-image presentation."
         }
       ],
       "title": "Large domed-shelled reptile with sturdy scaly legs on land"
@@ -438,7 +438,7 @@
         },
         {
           "type": "text",
-          "text": "Photo: iNaturalist contributor. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source photograph](https://www.inaturalist.org/photos/729922385). JPEG resized and recompressed."
+          "text": "Photo: iNaturalist contributor. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source photograph](https://www.inaturalist.org/photos/729922385). JPEG resized and recompressed. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         }
       ],
       "title": "Green lizard with protruding eyes gripping a person's wrist"
@@ -461,7 +461,7 @@
         },
         {
           "type": "text",
-          "text": "Photo: snail_hiker. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Source photograph](https://www.inaturalist.org/photos/203695198). JPEG resized and recompressed."
+          "text": "Photo: snail_hiker. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Source photograph](https://www.inaturalist.org/photos/203695198). JPEG resized and recompressed. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         }
       ],
       "title": "Small bright turquoise and black frog perched on wood"
@@ -484,7 +484,7 @@
         },
         {
           "type": "text",
-          "text": "Photo: iNaturalist contributor. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source photograph](https://www.inaturalist.org/photos/113744549). JPEG resized and recompressed."
+          "text": "Photo: iNaturalist contributor. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source photograph](https://www.inaturalist.org/photos/113744549). JPEG resized and recompressed. JPEG resized and recompressed for whole-image presentation."
         }
       ],
       "title": "Large armored aquatic reptile with a broad snout carrying young on its back"
@@ -507,7 +507,7 @@
         },
         {
           "type": "text",
-          "text": "Photo: R Vasconcellos. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Source photograph](https://www.inaturalist.org/photos/598829381). JPEG resized and recompressed."
+          "text": "Photo: R Vasconcellos. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Source photograph](https://www.inaturalist.org/photos/598829381). JPEG resized and recompressed. JPEG resized and recompressed for whole-image presentation."
         }
       ],
       "title": "Broad black fish with wing-like fins swimming above the seafloor"
@@ -530,7 +530,7 @@
         },
         {
           "type": "text",
-          "text": "Photo: Falk Viczian Solarboot-Projekte gGmbH. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Source photograph](https://www.inaturalist.org/photos/454639275). JPEG resized and recompressed."
+          "text": "Photo: Falk Viczian Solarboot-Projekte gGmbH. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Source photograph](https://www.inaturalist.org/photos/454639275). JPEG resized and recompressed. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         }
       ],
       "title": "Upright mottled brown fish with a horse-like head clinging near a branch"
@@ -553,7 +553,7 @@
         },
         {
           "type": "text",
-          "text": "Photo: nbasargin. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Source photograph](https://www.inaturalist.org/photos/608610047). JPEG resized and recompressed."
+          "text": "Photo: nbasargin. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Source photograph](https://www.inaturalist.org/photos/608610047). JPEG resized and recompressed. JPEG resized and recompressed for whole-image presentation."
         }
       ],
       "title": "Shelled marine reptile seen from above with four flippers extended"
@@ -576,7 +576,7 @@
         },
         {
           "type": "text",
-          "text": "Photo: Yves Bas. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Source photograph](https://www.inaturalist.org/photos/320909144). JPEG resized and recompressed."
+          "text": "Photo: Yves Bas. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Source photograph](https://www.inaturalist.org/photos/320909144). JPEG resized and recompressed. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         }
       ],
       "title": "Mottled soft-bodied marine animal with multiple arms camouflaged against rocks"
@@ -599,7 +599,7 @@
         },
         {
           "type": "text",
-          "text": "Photo: iNaturalist contributor. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source photograph](https://www.inaturalist.org/photos/305558239). JPEG resized and recompressed."
+          "text": "Photo: iNaturalist contributor. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source photograph](https://www.inaturalist.org/photos/305558239). JPEG resized and recompressed. JPEG resized and recompressed for whole-image presentation."
         }
       ],
       "title": "Translucent bell-shaped marine animals floating underwater"
@@ -622,7 +622,7 @@
         },
         {
           "type": "text",
-          "text": "Photo: Roger Rittmaster. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Source photograph](https://www.inaturalist.org/photos/75691769). JPEG resized and recompressed."
+          "text": "Photo: Roger Rittmaster. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Source photograph](https://www.inaturalist.org/photos/75691769). JPEG resized and recompressed. JPEG resized and recompressed for whole-image presentation."
         }
       ],
       "title": "Mottled marine crustacean with large claws and long antennae on the seafloor"
@@ -645,7 +645,7 @@
         },
         {
           "type": "text",
-          "text": "Photo: iNaturalist contributor. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source photograph](https://www.inaturalist.org/photos/169360078). JPEG resized and recompressed."
+          "text": "Photo: iNaturalist contributor. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source photograph](https://www.inaturalist.org/photos/169360078). JPEG resized and recompressed. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         }
       ],
       "title": "Cluster of orange and black butterflies among green leaves"
@@ -668,7 +668,7 @@
         },
         {
           "type": "text",
-          "text": "Photo: George Chernilevsky. Public domain. [Pandinus imperator 2009 G1.jpg](https://commons.wikimedia.org/wiki/File:Pandinus_imperator_2009_G1.jpg). JPEG resized and recompressed."
+          "text": "Photo: George Chernilevsky. Public domain. [Pandinus imperator 2009 G1.jpg](https://commons.wikimedia.org/wiki/File:Pandinus_imperator_2009_G1.jpg). JPEG resized and recompressed. JPEG resized and recompressed for whole-image presentation."
         }
       ],
       "title": "Black arachnid with large pincers and a curved segmented tail on sand"
@@ -691,7 +691,7 @@
         },
         {
           "type": "text",
-          "text": "Photo: iNaturalist contributor. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source photograph](https://www.inaturalist.org/photos/223070926). JPEG resized and recompressed."
+          "text": "Photo: iNaturalist contributor. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Source photograph](https://www.inaturalist.org/photos/223070926). JPEG resized and recompressed. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         }
       ],
       "title": "Large hairy spider with thick black and orange legs on a rock"
@@ -714,7 +714,7 @@
         },
         {
           "type": "text",
-          "text": "Photo: Sara Navarro. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Source photograph](https://www.inaturalist.org/photos/427608964). JPEG resized and recompressed."
+          "text": "Photo: Sara Navarro. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Source photograph](https://www.inaturalist.org/photos/427608964). JPEG resized and recompressed. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         }
       ],
       "title": "Small reddish insect carrying a green piece of leaf above its body"
