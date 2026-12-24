@@ -1,6 +1,6 @@
 # Authoring and publishing card sets
 
-A publisher catalog lists independently importable card sets. Each set has its own stable UUID, content version, manifest and local assets. See the published example sets in `sets/`. The canonical content specification, schemas and reference validators are maintained separately.
+A publisher catalog lists independently importable card sets. Each set has its own stable UUID, content version, manifest and local assets. See the published example sets in `sets/`. See the [draft content specification](CONTENT_STANDARD.md) for the format contract. The canonical standard, schemas and reference validators are maintained separately.
 
 ## Create a set
 
@@ -20,13 +20,31 @@ Use JPEG (.jpg or .jpeg) for photographs and PNG (.png) for diagrams or transpar
 | Decoded image dimensions (width × height) | 25,000,000 pixels |
 | Total expanded asset bytes per set | 250 MiB |
 
-Authoring recommendations (not import restrictions):
+### Card pictures
 
-- Aim for 1,600–2,400 pixels on the longest edge and at least 800 pixels on the shortest edge; do not upscale rare low-resolution photos.
-- Aim for 250–750 KB per photograph (approximately 500 KB typical; 1 MB recommended maximum). Use approximately 80–85% JPEG quality.
-- Preserve the original aspect ratio. Favor portrait or square images where practical, without removing essential content.
-- Choose a clear subject, inspect the finished image, and provide meaningful alt text that does not unnecessarily reveal the answer.
-- Record source, creator, image-specific license and modifications. Attribute each image on the card back and in a credits file as appropriate. Keep any required license notices and share-alike terms. Do not assume a public image is freely reusable.
+These are authoring recommendations, not additional import restrictions. A valid picture that does not qualify for fill is shown whole, without filling the card. Existing file type, encoded file size, decoded pixel count and total set asset limits still apply.
+
+**Shape**
+- Use 2:3 portrait (width:height). For landscape-only sets, use 3:2.
+- The app fills the card with a single eligible picture when its width/height is 0.60 to 0.75 inclusive, or 1.33 to 1.67 inclusive for landscape-only sets, and the minimum width below is met. Trim the edges evenly. For multiple images on a face, retain the existing block layout rather than treating them as a single full-card picture.
+
+**Size**
+- Recommended: 1200 × 1800 pixels (1800 × 1200 for landscape-only sets).
+- Minimum width to fill the card: 600 pixels (900 for landscape-only sets). Do not upscale a low-resolution source merely to qualify for fill.
+
+**Safe area**
+- Keep the subject and essential detail clear of the top 10%, bottom 30% and 6% at each side of the picture. Labels and card text may cover these areas, and edges may be trimmed.
+- Review the finished composition with these areas masked. If cropping would remove essential detail, choose a different crop or retain a whole-image composition outside the fill range.
+
+**File**
+- Use JPEG at about 80% quality for photographs, ideally under 500 KB.
+- Use PNG for diagrams and line art. PNGs with transparent or partially transparent pixels are shown whole on a plain background, even if their dimensions qualify for fill.
+
+**Content**
+- Use one picture per card face. Existing valid multi-image faces remain supported.
+- Do not put text in the picture that repeats the question or gives away the answer.
+- Pictures that must be seen edge to edge, such as maps and charts, should use a shape outside the fill range.
+- Every picture needs meaningful alt text that does not reveal the answer, and a recorded source, creator and license. Record any cropping, resizing or other modifications; preserve applicable attribution and license requirements.
 
 ## Update an existing set
 
