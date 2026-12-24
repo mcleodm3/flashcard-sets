@@ -1,6 +1,6 @@
 # Authoring and publishing card sets
 
-A publisher catalog lists independently importable card sets. Each set has its own stable UUID, content version, manifest and local assets. See the published example sets in `sets/`. See the [draft content specification](CONTENT_STANDARD.md) for the format contract. The canonical standard, schemas and reference validators are maintained separately.
+A publisher catalog lists independently importable card sets. Each set has its own stable UUID, content version, manifest and local assets. See the published example sets in `sets/`. See the [draft content specification](CONTENT_STANDARD.md) for the format contract. Draft reference schemas and validators are available in this repository; the canonical standard is maintained separately.
 
 ## Create a set
 
@@ -44,7 +44,7 @@ These are authoring recommendations, not additional import restrictions. A valid
 - Use one picture per card face. Existing valid multi-image faces remain supported.
 - Do not put text in the picture that repeats the question or gives away the answer.
 - Pictures that must be seen edge to edge, such as maps and charts, should use a shape outside the fill range.
-- Every picture needs meaningful alt text that does not reveal the answer, and a recorded source, creator and license. Record any cropping, resizing or other modifications; preserve applicable attribution and license requirements.
+- Every picture needs meaningful alt text that does not reveal the answer. Put the creator, license (with a license link where applicable), source link and any modifications in the image block’s optional credit string. Use the same Markdown subset as card text, including links. If the image is public domain, state that status. Credit is separate from alt; do not add photo attribution as front or back text. Omit credit when no attribution is supplied; an image without the field remains valid. Preserve applicable attribution and license requirements.
 
 ## Update an existing set
 
@@ -55,10 +55,10 @@ These are authoring recommendations, not additional import restrictions. A valid
 
 ## Validate and publish
 
-Use the reference set and catalog validators before publishing. Confirm required assets decode, remain within bounds, and exactly match their referenced paths. Review factual content independently; validation alone cannot establish accuracy. Commit the manifest, its assets and the catalog entry together. A failed import or update must leave the user's existing library intact. Oversized, corrupt, missing or unsupported images are not automatically repaired or resized by the app.
+Use the reference set and catalog validators before publishing. Confirm required assets decode, remain within bounds, and exactly match their referenced paths. Verify that any supplied image credit is nonblank, accurately identifies the source and license, and preserves required links and notices. Do not publish sets using credit until the app supports the field. Review factual content independently; validation alone cannot establish accuracy. Commit the manifest, its assets and the catalog entry together. A failed import or update must leave the user's existing library intact. Oversized, corrupt, missing or unsupported images are not automatically repaired or resized by the app.
 
 Share the repository URL for catalog import. Portable local imports are single-set ZIP archives (.cardset or compatible .zip) with `set.json` at the archive root and the required assets alongside it. A text-only `set.json` can also be imported directly.
 
 ## Author with AI
 
-Give your assistant the current standard, schemas and validator, and a relevant example. Specify the topic, audience, number of cards, whether there are answers, and image needs. Ask it to verify factual answers, preserve identities during updates, follow the image guidance above, record sources and licenses, and return validated complete set directories. Never publish private source notes or the AI review materials.
+Give your assistant the current standard, schemas and validator, and a relevant example. Specify the topic, audience, number of cards, whether there are answers, and image needs. Ask it to verify factual answers, preserve identities during updates, follow the image guidance above, record sources and licenses in image credit, and return validated complete set directories. Never publish private source notes or the AI review materials.

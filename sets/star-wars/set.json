@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "a937a22f-865f-54c4-a30a-1859446c8f26",
-  "contentVersion": 5,
+  "contentVersion": 6,
   "title": "Star Wars Trivia",
   "description": "Trivia from Episodes I–VI and the making of the films. Includes text and visual identification cards.",
   "language": "en",
@@ -721,7 +721,8 @@
         {
           "type": "image",
           "path": "assets/location-tikal.jpg",
-          "alt": "Tall stepped stone temple rising from a grassy plaza."
+          "alt": "Tall stepped stone temple rising from a grassy plaza.",
+          "credit": "Photo: Kaldari. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Tikal Temple I 02.jpg](https://commons.wikimedia.org/wiki/File:Tikal_Temple_I_02.jpg). JPEG resized and recompressed. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         },
         {
           "type": "text",
@@ -732,10 +733,6 @@
         {
           "type": "text",
           "text": "**Tikal**\n\nTikal lies in Guatemala. Its temples rise above the surrounding rainforest."
-        },
-        {
-          "type": "text",
-          "text": "Photo: Kaldari. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Tikal Temple I 02.jpg](https://commons.wikimedia.org/wiki/File:Tikal_Temple_I_02.jpg). JPEG resized and recompressed. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         }
       ],
       "title": "Tall stepped stone temple rising from a grassy plaza"
@@ -748,7 +745,8 @@
         {
           "type": "image",
           "path": "assets/location-finse.jpg",
-          "alt": "Glacier between rocky mountain slopes beneath low clouds."
+          "alt": "Glacier between rocky mountain slopes beneath low clouds.",
+          "credit": "Photo: Graham Lewis. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). [Hardangerjoekulen.jpg](https://commons.wikimedia.org/wiki/File:Hardangerjoekulen.jpg). JPEG recompressed. JPEG resized and recompressed for whole-image presentation."
         },
         {
           "type": "text",
@@ -759,10 +757,6 @@
         {
           "type": "text",
           "text": "**Norway**\n\nThe crew filmed near Finse and the Hardangerjøkulen glacier."
-        },
-        {
-          "type": "text",
-          "text": "Photo: Graham Lewis. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). [Hardangerjoekulen.jpg](https://commons.wikimedia.org/wiki/File:Hardangerjoekulen.jpg). JPEG recompressed. JPEG resized and recompressed for whole-image presentation."
         }
       ],
       "title": "Glacier between rocky mountain slopes beneath low clouds"
@@ -775,7 +769,8 @@
         {
           "type": "image",
           "path": "assets/location-dantes-view.jpg",
-          "alt": "Pale salt flats below a steep desert ridge, with distant mountains."
+          "alt": "Pale salt flats below a steep desert ridge, with distant mountains.",
+          "credit": "Photo: Z3lvs. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Death Valley salt flats below steep slopes from Dante's View, Death Valley National Park.jpg](https://commons.wikimedia.org/wiki/File:Death_Valley_salt_flats_below_steep_slopes_from_Dante%27s_View%2C_Death_Valley_National_Park.jpg). JPEG resized and recompressed. JPEG resized and recompressed for whole-image presentation."
         },
         {
           "type": "text",
@@ -786,10 +781,6 @@
         {
           "type": "text",
           "text": "**Death Valley National Park**\n\nThe view from Dante's View was used for the scene in which Luke and Obi-Wan look toward Mos Eisley."
-        },
-        {
-          "type": "text",
-          "text": "Photo: Z3lvs. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Death Valley salt flats below steep slopes from Dante's View, Death Valley National Park.jpg](https://commons.wikimedia.org/wiki/File:Death_Valley_salt_flats_below_steep_slopes_from_Dante%27s_View%2C_Death_Valley_National_Park.jpg). JPEG resized and recompressed. JPEG resized and recompressed for whole-image presentation."
         }
       ],
       "title": "Pale salt flats below a steep desert ridge, with distant mountains"
@@ -802,7 +793,8 @@
         {
           "type": "image",
           "path": "assets/location-redwoods.jpg",
-          "alt": "Tall reddish tree trunks rising in a green forest."
+          "alt": "Tall reddish tree trunks rising in a green forest.",
+          "credit": "Photo: Jason Hollinger. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). [Redwood (993232132).jpg](https://commons.wikimedia.org/wiki/File:Redwood_%28993232132%29.jpg). JPEG resized and recompressed. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         },
         {
           "type": "text",
@@ -813,10 +805,6 @@
         {
           "type": "text",
           "text": "**California**\n\nRedwood forests in the north of the state provided locations for the film."
-        },
-        {
-          "type": "text",
-          "text": "Photo: Jason Hollinger. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). [Redwood (993232132).jpg](https://commons.wikimedia.org/wiki/File:Redwood_%28993232132%29.jpg). JPEG resized and recompressed. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         }
       ],
       "title": "Tall reddish tree trunks rising in a green forest"
@@ -829,7 +817,8 @@
         {
           "type": "image",
           "path": "assets/location-seville.jpg",
-          "alt": "Broad plaza with ornate buildings and horse-drawn carriages."
+          "alt": "Broad plaza with ornate buildings and horse-drawn carriages.",
+          "credit": "Photo: Yair Haklai. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Plaza de España-Seville.jpg](https://commons.wikimedia.org/wiki/File:Plaza_de_Espa%C3%B1a-Seville.jpg). JPEG recompressed. JPEG recompressed for whole-image presentation."
         },
         {
           "type": "text",
@@ -840,10 +829,6 @@
         {
           "type": "text",
           "text": "**Seville**\n\nPlaza de España was used for scenes set in Theed."
-        },
-        {
-          "type": "text",
-          "text": "Photo: Yair Haklai. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Plaza de España-Seville.jpg](https://commons.wikimedia.org/wiki/File:Plaza_de_Espa%C3%B1a-Seville.jpg). JPEG recompressed. JPEG recompressed for whole-image presentation."
         }
       ],
       "title": "Broad plaza with ornate buildings and horse-drawn carriages"
@@ -856,7 +841,8 @@
         {
           "type": "image",
           "path": "assets/location-como.jpg",
-          "alt": "Historic villa and landscaped garden above a lake."
+          "alt": "Historic villa and landscaped garden above a lake.",
+          "credit": "Photo: Manuela Giraudo. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Villa del Balbianello sul lago di Como.jpg](https://commons.wikimedia.org/wiki/File:Villa_del_Balbianello_sul_lago_di_Como.jpg). JPEG resized and recompressed. JPEG resized and recompressed for whole-image presentation."
         },
         {
           "type": "text",
@@ -867,10 +853,6 @@
         {
           "type": "text",
           "text": "**Lake Como**\n\nVilla del Balbianello in Lenno served as the Naboo lake retreat."
-        },
-        {
-          "type": "text",
-          "text": "Photo: Manuela Giraudo. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Villa del Balbianello sul lago di Como.jpg](https://commons.wikimedia.org/wiki/File:Villa_del_Balbianello_sul_lago_di_Como.jpg). JPEG resized and recompressed. JPEG resized and recompressed for whole-image presentation."
         }
       ],
       "title": "Historic villa and landscaped garden above a lake"
@@ -883,7 +865,8 @@
         {
           "type": "image",
           "path": "assets/location-etna.jpg",
-          "alt": "Glowing red lava beneath dark clouds rising from a volcano."
+          "alt": "Glowing red lava beneath dark clouds rising from a volcano.",
+          "credit": "Photo: U.S. Navy, Photographer’s Mate 3rd Class Richard W. Williams. Public domain (U.S. Navy). [Mount Etna erupting 2002.jpg](https://commons.wikimedia.org/wiki/File:Mount_Etna_erupting_2002.jpg). JPEG resized and recompressed. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         },
         {
           "type": "text",
@@ -894,10 +877,6 @@
         {
           "type": "text",
           "text": "**Mount Etna**\n\nThe real volcano is on the Italian island of Sicily."
-        },
-        {
-          "type": "text",
-          "text": "Photo: U.S. Navy, Photographer’s Mate 3rd Class Richard W. Williams. Public domain (U.S. Navy). [Mount Etna erupting 2002.jpg](https://commons.wikimedia.org/wiki/File:Mount_Etna_erupting_2002.jpg). JPEG resized and recompressed. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         }
       ],
       "title": "Glowing red lava beneath dark clouds rising from a volcano"
@@ -910,7 +889,8 @@
         {
           "type": "image",
           "path": "assets/portrait-ewan-mcgregor.jpg",
-          "alt": "Short-haired man in a dark jacket and scarf at night."
+          "alt": "Short-haired man in a dark jacket and scarf at night.",
+          "credit": "Photo: Greg2600. [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). [Ewan McGregor (48056106887).jpg](https://commons.wikimedia.org/wiki/File:Ewan_McGregor_%2848056106887%29.jpg). Cropped and recompressed JPEG. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         },
         {
           "type": "text",
@@ -921,10 +901,6 @@
         {
           "type": "text",
           "text": "**Obi-Wan Kenobi**\n\nEwan McGregor played the younger version of the character originally portrayed by Alec Guinness."
-        },
-        {
-          "type": "text",
-          "text": "Photo: Greg2600. [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). [Ewan McGregor (48056106887).jpg](https://commons.wikimedia.org/wiki/File:Ewan_McGregor_%2848056106887%29.jpg). Cropped and recompressed JPEG. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         }
       ],
       "title": "Short-haired man in a dark jacket and scarf at night"
@@ -937,7 +913,8 @@
         {
           "type": "image",
           "path": "assets/portrait-natalie-portman.jpg",
-          "alt": "Woman with shoulder-length brown hair wearing a patterned dress."
+          "alt": "Woman with shoulder-length brown hair wearing a patterned dress.",
+          "credit": "Photo: Gage Skidmore. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). [Natalie Portman by Gage Skidmore (cropped).jpg](https://commons.wikimedia.org/wiki/File:Natalie_Portman_by_Gage_Skidmore_%28cropped%29.jpg). JPEG resized and recompressed. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         },
         {
           "type": "text",
@@ -948,10 +925,6 @@
         {
           "type": "text",
           "text": "**Padmé Amidala**\n\nNatalie Portman played Padmé across the prequel trilogy."
-        },
-        {
-          "type": "text",
-          "text": "Photo: Gage Skidmore. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). [Natalie Portman by Gage Skidmore (cropped).jpg](https://commons.wikimedia.org/wiki/File:Natalie_Portman_by_Gage_Skidmore_%28cropped%29.jpg). JPEG resized and recompressed. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         }
       ],
       "title": "Woman with shoulder-length brown hair wearing a patterned dress"
@@ -964,7 +937,8 @@
         {
           "type": "image",
           "path": "assets/portrait-liam-neeson.jpg",
-          "alt": "Gray-haired man in a dark suit and light shirt outdoors."
+          "alt": "Gray-haired man in a dark suit and light shirt outdoors.",
+          "credit": "Photo: Mario A. P.. [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). [Liam Neeson.jpg](https://commons.wikimedia.org/wiki/File:Liam_Neeson.jpg). Cropped and recompressed JPEG. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         },
         {
           "type": "text",
@@ -975,10 +949,6 @@
         {
           "type": "text",
           "text": "**Qui-Gon Jinn**\n\nLiam Neeson played the Jedi who mentored Obi-Wan."
-        },
-        {
-          "type": "text",
-          "text": "Photo: Mario A. P.. [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). [Liam Neeson.jpg](https://commons.wikimedia.org/wiki/File:Liam_Neeson.jpg). Cropped and recompressed JPEG. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         }
       ],
       "title": "Gray-haired man in a dark suit and light shirt outdoors"
@@ -991,7 +961,8 @@
         {
           "type": "image",
           "path": "assets/portrait-samuel-jackson.jpg",
-          "alt": "Man in a dark baseball cap and glasses speaking into a microphone."
+          "alt": "Man in a dark baseball cap and glasses speaking into a microphone.",
+          "credit": "Photo: Gage Skidmore. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). [Samuel L. Jackson by Gage Skidmore 2.jpg](https://commons.wikimedia.org/wiki/File:Samuel_L._Jackson_by_Gage_Skidmore_2.jpg). JPEG resized and recompressed. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         },
         {
           "type": "text",
@@ -1002,10 +973,6 @@
         {
           "type": "text",
           "text": "**Mace Windu**\n\nSamuel L. Jackson played Mace Windu in the prequel trilogy."
-        },
-        {
-          "type": "text",
-          "text": "Photo: Gage Skidmore. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). [Samuel L. Jackson by Gage Skidmore 2.jpg](https://commons.wikimedia.org/wiki/File:Samuel_L._Jackson_by_Gage_Skidmore_2.jpg). JPEG resized and recompressed. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         }
       ],
       "title": "Man in a dark baseball cap and glasses speaking into a microphone"
@@ -1018,7 +985,8 @@
         {
           "type": "image",
           "path": "assets/portrait-ian-mcdiarmid.jpg",
-          "alt": "Balding man with glasses holding a microphone."
+          "alt": "Balding man with glasses holding a microphone.",
+          "credit": "Photo: Pedro Heshike for Galaxy Con. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). [Ian McDiarmid (53614482637).jpg](https://commons.wikimedia.org/wiki/File:Ian_McDiarmid_%2853614482637%29.jpg). JPEG resized and recompressed. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         },
         {
           "type": "text",
@@ -1029,10 +997,6 @@
         {
           "type": "text",
           "text": "**Palpatine (Darth Sidious / the Emperor)**\n\nIan McDiarmid portrayed the same character as both the Republic's chancellor and the Emperor."
-        },
-        {
-          "type": "text",
-          "text": "Photo: Pedro Heshike for Galaxy Con. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). [Ian McDiarmid (53614482637).jpg](https://commons.wikimedia.org/wiki/File:Ian_McDiarmid_%2853614482637%29.jpg). JPEG resized and recompressed. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         }
       ],
       "title": "Balding man with glasses holding a microphone"
@@ -1045,7 +1009,8 @@
         {
           "type": "image",
           "path": "assets/portrait-billy-dee-williams.jpg",
-          "alt": "Smiling man with a mustache speaking into a microphone."
+          "alt": "Smiling man with a mustache speaking into a microphone.",
+          "credit": "Photo: Gage Skidmore. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). [Billy Dee Williams by Gage Skidmore.jpg](https://commons.wikimedia.org/wiki/File:Billy_Dee_Williams_by_Gage_Skidmore.jpg). JPEG resized and recompressed. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         },
         {
           "type": "text",
@@ -1056,10 +1021,6 @@
         {
           "type": "text",
           "text": "**Lando Calrissian**\n\nBilly Dee Williams portrayed Lando in the original trilogy."
-        },
-        {
-          "type": "text",
-          "text": "Photo: Gage Skidmore. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). [Billy Dee Williams by Gage Skidmore.jpg](https://commons.wikimedia.org/wiki/File:Billy_Dee_Williams_by_Gage_Skidmore.jpg). JPEG resized and recompressed. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         }
       ],
       "title": "Smiling man with a mustache speaking into a microphone"
@@ -1072,7 +1033,8 @@
         {
           "type": "image",
           "path": "assets/portrait-christopher-lee.jpg",
-          "alt": "White-haired man with a beard wearing a coat and bow tie."
+          "alt": "White-haired man with a beard wearing a coat and bow tie.",
+          "credit": "Photo: Avda. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). [Christopher Lee at the Berlin International Film Festival 2013.jpg](https://commons.wikimedia.org/wiki/File:Christopher_Lee_at_the_Berlin_International_Film_Festival_2013.jpg). JPEG recompressed. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         },
         {
           "type": "text",
@@ -1083,10 +1045,6 @@
         {
           "type": "text",
           "text": "**Count Dooku (Darth Tyranus)**\n\nChristopher Lee returned to the role in Revenge of the Sith."
-        },
-        {
-          "type": "text",
-          "text": "Photo: Avda. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). [Christopher Lee at the Berlin International Film Festival 2013.jpg](https://commons.wikimedia.org/wiki/File:Christopher_Lee_at_the_Berlin_International_Film_Festival_2013.jpg). JPEG recompressed. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         }
       ],
       "title": "White-haired man with a beard wearing a coat and bow tie"
@@ -1099,7 +1057,8 @@
         {
           "type": "image",
           "path": "assets/image-mark-hamill.jpg",
-          "alt": "Man with short gray-brown hair and a beard wearing a dark jacket."
+          "alt": "Man with short gray-brown hair and a beard wearing a dark jacket.",
+          "credit": "Photo: Gage Skidmore. [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). [Source photograph](https://commons.wikimedia.org/wiki/File:Mark_Hamill_%2848419236062%29_Cropped.jpg). Unchanged cropped JPEG as published on Commons. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         },
         {
           "type": "text",
@@ -1110,10 +1069,6 @@
         {
           "type": "text",
           "text": "**Mark Hamill**\n\nHe played Luke Skywalker."
-        },
-        {
-          "type": "text",
-          "text": "Photo: Gage Skidmore. [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). [Source photograph](https://commons.wikimedia.org/wiki/File:Mark_Hamill_%2848419236062%29_Cropped.jpg). Unchanged cropped JPEG as published on Commons. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         }
       ],
       "title": "Man with short gray-brown hair and a beard wearing a dark jacket"
@@ -1126,7 +1081,8 @@
         {
           "type": "image",
           "path": "assets/image-carrie-fisher.jpg",
-          "alt": "Woman with swept-back brown hair wearing a dark blue jacket."
+          "alt": "Woman with swept-back brown hair wearing a dark blue jacket.",
+          "credit": "Photo: Riccardo Ghilardi. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). [Source photograph](https://commons.wikimedia.org/wiki/File%3ACarrie_Fisher_2013_cropped_retouched.jpg). Unchanged original JPEG as published on Commons. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         },
         {
           "type": "text",
@@ -1137,10 +1093,6 @@
         {
           "type": "text",
           "text": "**Carrie Fisher**\n\nShe played Princess Leia."
-        },
-        {
-          "type": "text",
-          "text": "Photo: Riccardo Ghilardi. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). [Source photograph](https://commons.wikimedia.org/wiki/File%3ACarrie_Fisher_2013_cropped_retouched.jpg). Unchanged original JPEG as published on Commons. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         }
       ],
       "title": "Woman with swept-back brown hair wearing a dark blue jacket"
@@ -1153,7 +1105,8 @@
         {
           "type": "image",
           "path": "assets/image-harrison-ford.jpg",
-          "alt": "Gray-haired man in a black dinner jacket and bow tie."
+          "alt": "Gray-haired man in a black dinner jacket and bow tie.",
+          "credit": "Photo: Gage Skidmore. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). [Source photograph](https://commons.wikimedia.org/wiki/File:Harrison_Ford_by_Gage_Skidmore_2.jpg). JPEG resized. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         },
         {
           "type": "text",
@@ -1164,10 +1117,6 @@
         {
           "type": "text",
           "text": "**Harrison Ford**\n\nHe played Han Solo."
-        },
-        {
-          "type": "text",
-          "text": "Photo: Gage Skidmore. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). [Source photograph](https://commons.wikimedia.org/wiki/File:Harrison_Ford_by_Gage_Skidmore_2.jpg). JPEG resized. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         }
       ],
       "title": "Gray-haired man in a black dinner jacket and bow tie"
@@ -1180,7 +1129,8 @@
         {
           "type": "image",
           "path": "assets/image-alec-guinness.jpg",
-          "alt": "Color portrait of a balding man in a dark suit and patterned tie."
+          "alt": "Color portrait of a balding man in a dark suit and patterned tie.",
+          "credit": "Photo: Allan Warren. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Source photograph](https://commons.wikimedia.org/wiki/File%3ASir_Alec_Guiness.png). Converted from PNG to JPEG. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         },
         {
           "type": "text",
@@ -1191,10 +1141,6 @@
         {
           "type": "text",
           "text": "**Alec Guinness**\n\nThe original trilogy introduces him as the older Jedi mentor."
-        },
-        {
-          "type": "text",
-          "text": "Photo: Allan Warren. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Source photograph](https://commons.wikimedia.org/wiki/File%3ASir_Alec_Guiness.png). Converted from PNG to JPEG. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         }
       ],
       "title": "Color portrait of a balding man in a dark suit and patterned tie"
@@ -1207,7 +1153,8 @@
         {
           "type": "image",
           "path": "assets/image-anthony-daniels.jpg",
-          "alt": "Smiling man with gray hair against a light background."
+          "alt": "Smiling man with gray hair against a light background.",
+          "credit": "Photo: Major Nelson. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). [Source photograph](https://commons.wikimedia.org/wiki/File%3AAnthony_Daniels_2011.jpg). Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         },
         {
           "type": "text",
@@ -1218,10 +1165,6 @@
         {
           "type": "text",
           "text": "**Anthony Daniels**\n\nHe appears as the protocol droid in the original film."
-        },
-        {
-          "type": "text",
-          "text": "Photo: Major Nelson. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). [Source photograph](https://commons.wikimedia.org/wiki/File%3AAnthony_Daniels_2011.jpg). Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         }
       ],
       "title": "Smiling man with gray hair against a light background"
@@ -1234,7 +1177,8 @@
         {
           "type": "image",
           "path": "assets/image-peter-mayhew.jpg",
-          "alt": "Long-haired man wearing glasses, sitting onstage and speaking into a microphone."
+          "alt": "Long-haired man wearing glasses, sitting onstage and speaking into a microphone.",
+          "credit": "Photo: Super Festivals. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). [Source photograph](https://commons.wikimedia.org/wiki/File%3AFSC2015_-_Peter_Mayhew_13.jpg). JPEG resized. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         },
         {
           "type": "text",
@@ -1245,10 +1189,6 @@
         {
           "type": "text",
           "text": "**Peter Mayhew**\n\nMayhew played the Wookiee in the original film."
-        },
-        {
-          "type": "text",
-          "text": "Photo: Super Festivals. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). [Source photograph](https://commons.wikimedia.org/wiki/File%3AFSC2015_-_Peter_Mayhew_13.jpg). JPEG resized. Reframed to 2:3 portrait and JPEG recompressed for card presentation."
         }
       ],
       "title": "Long-haired man wearing glasses, sitting onstage and speaking into a microphone"

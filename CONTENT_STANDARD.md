@@ -1,6 +1,6 @@
 # Portable card-set format | Draft specification
 
-Version: 1.0 candidate (card picture guidance revised; set schema unchanged)  
+Version: 1.0 candidate (optional image credit added; schemaVersion remains 1)  
 Date: December 23, 2026  
 Status: Recommended implementation contract, subject to prototype validation. Not a registered or finalized standard.
 
@@ -22,7 +22,7 @@ This defines a small domain-specific interchange format using widely implemented
 
 ## 2. Normative conventions
 
-The included set.schema.json and catalog.schema.json are JSON Schema Draft 2020-12 structural validators for individual sets and publisher catalogs respectively. The set schema and its version are unchanged. This prose also defines semantic constraints (such as unique IDs, referential integrity and asset validation) that the schema cannot enforce. Both must pass. Implement runtime validation in Swift; do not depend on Python on the device.
+The included set.schema.json and catalog.schema.json are JSON Schema Draft 2020-12 structural validators for individual sets and publisher catalogs respectively. The set schema includes optional image credit metadata. The set schemaVersion remains 1. This prose also defines semantic constraints (such as unique IDs, referential integrity and asset validation) that the schema cannot enforce. Both must pass. Implement runtime validation in Swift; do not depend on Python on the device.
 
 MUST = required. SHOULD = recommendation. This document is a proposed v1 contract, not an adopted industry flashcard standard. The scope is authored content only. Preferences, sessions, history and backups are separate private formats.
 
@@ -64,7 +64,7 @@ example-set/
 
 Version choices are deliberately simple integers. Content version increases for any distributed change including assets or metadata. A same-ID, same-contentVersion package with differing bytes is an authoring error; do not silently adopt it. An older revision is not applied automatically. The importer may compare a digest of the exact manifest and referenced assets as well as revision/source commit. Commit hash identifies a source snapshot, not a portable content version.
 
-Unsupported schemaVersion MUST fail with an explanatory message and retain the installed copy. A future incompatible format increments schemaVersion; migrations and compatibility must be explicit. New behavior-defining fields require a version understood by the reader. Unknown top-level/card/block fields are rejected rather than silently changing semantics. Namespaced extensions are informational only.
+Unsupported schemaVersion MUST fail with an explanatory message and retain the installed copy. A future incompatible format increments schemaVersion; migrations and compatibility must be explicit. New behavior-defining fields require a version understood by the reader. Unknown top-level/card/block fields are rejected rather than silently changing semantics. Namespaced extensions are informational only. The optional image credit field is an additive attribution field in this draft of v1. Existing v1 sets without credit remain valid. Earlier strict v1 readers may reject the new field; do not distribute sets using credit until the app supports it.
 
 ### 2.3 Categories
 
@@ -98,11 +98,11 @@ Text:
 Images:
 
 ```json
-{"type":"image","path":"assets/shape.png","alt":"A blue geometric outline on white."}
+{"type":"image","path":"assets/okapi.jpg","alt":"Dark brown hoofed mammal with large ears, pale face and striped upper legs.","credit":"Photo: Trisha Shears from Louisville, Kentucky, United States. [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). [Source photograph](https://commons.wikimedia.org/wiki/File%3AOkapi001.jpg). JPEG recompressed for whole-image presentation."}
 ```
 
 - Text is nonblank Unicode; default interpretation is the supported Markdown subset (paragraphs, headings, emphasis, lists, line breaks, standard inline links). No raw HTML, scripts, remote images, arbitrary CSS or embedded media markup. Render unsupported Markdown constructs safely as text where possible; do not create active HTML. Links require explicit user action, use allowed schemes and never auto-fetch. Images use image blocks rather than Markdown image syntax.
-- Image uses a validated local .png, .jpg or .jpeg file. Other image formats can be evaluated in later revisions. alt is a nonblank accessibility description. The app uses fill for eligible pictures and whole-image fit otherwise, as described in Card pictures below. Do not specify pixel size, cropping, font, colors or layout in the manifest.
+- Image uses a validated local .png, .jpg or .jpeg file. Other image formats can be evaluated in later revisions. alt is a nonblank accessibility description. An image block MAY include credit, an optional nonblank string containing image attribution in the same supported Markdown subset as text, including inline links. Record the creator, license (link to the license where applicable), source link and any modifications; identify public-domain status where applicable. Credit is separate from alt and card face text. The app must make the credit accessible to users, including its links, without treating it as a question, answer or an additional content block. It may be shown separately from the card face to avoid revealing answers. Do not duplicate credit as card text. Text blocks do not support credit. An absent credit remains valid. The app uses fill for eligible pictures and whole-image fit otherwise, as described in Card pictures below. Do not specify pixel size, cropping, font, colors or layout in the manifest.
 - This discriminated block structure permits future audio/video blocks in a future version. Audio/video are not valid v1 block types; fail clearly rather than silently omit them.
 
 ### Card pictures
@@ -129,7 +129,7 @@ These are authoring recommendations, not additional import restrictions. A valid
 - Use one picture per card face. Existing valid multi-image faces remain supported.
 - Do not put text in the picture that repeats the question or gives away the answer.
 - Pictures that must be seen edge to edge, such as maps and charts, should use a shape outside the fill range.
-- Every picture needs meaningful alt text that does not reveal the answer, and a recorded source, creator and license. Record any cropping, resizing or other modifications; preserve applicable attribution and license requirements.
+- Every picture needs meaningful alt text that does not reveal the answer, and a recorded source, creator and license or public-domain status. Put attribution and any cropping, resizing or other modifications in the image block’s credit field. Preserve applicable attribution and license requirements.
 
 ### 2.6 Example
 
@@ -243,7 +243,7 @@ Text-only sets can import standalone JSON. Use .cardset package for general shar
 
 Structural validation: required fields, types, enums, versions, nonempty front, assessable back, image-only title, identifier patterns and supported block types.
 
-Semantic validation: duplicate card/category IDs, unknown category references, reserved IDs, canonical UUID, whitespace-only content, safe paths, real media type and decode, all referenced assets present, stable source identity, monotonic revision. Reject duplicate JSON object keys if detected; make parser behavior deterministic. Apply the same untrusted-input rules to catalogs, including duplicate entry IDs/paths, safe paths and matching set metadata. Enforce input and resource limits before fully decoding, including JSON nesting depth, actual expanded archive size, file count, path length and image dimensions. Reject archive traversal, symlinks, duplicate normalized paths, encrypted archives and nested archives. Treat publisher-supplied links, names and text as untrusted.
+Semantic validation: duplicate card/category IDs, unknown category references, reserved IDs, canonical UUID, whitespace-only text, alt or supplied credit, safe paths, real media type and decode, all referenced assets present, stable source identity, monotonic revision. Reject duplicate JSON object keys if detected; make parser behavior deterministic. Apply the same untrusted-input rules to catalogs, including duplicate entry IDs/paths, safe paths and matching set metadata. Enforce input and resource limits before fully decoding, including JSON nesting depth, actual expanded archive size, file count, path length and image dimensions. Reject archive traversal, symlinks, duplicate normalized paths, encrypted archives and nested archives. Treat publisher-supplied links, names and text as untrusted.
 
 Agreed JSON nesting limit: 64 levels; reject JSON nested more than 64 levels. Existing image and set asset limits: 5 MiB (5,242,880 bytes) per encoded image, 250 MiB total expanded asset bytes and 25,000,000 decoded pixels per image. Other proposed prototype limits (not product commitments): 5,000 cards/set, 5 MB manifest, at most 10,000 archive entries, maximum 16 blocks per face. Verify with representative sets and devices. Return specific errors; allow no partial import of an individual set. Transport over HTTPS. The app must not execute instructions in content or access private data based on it.
 
@@ -251,13 +251,13 @@ Agreed JSON nesting limit: 64 levels; reject JSON nested more than 64 levels. Ex
 
 - Copy an example set, choose a new UUID using a standard UUID generator, make meaningful unique card IDs and set contentVersion to 1.
 - Add categories at set level and refer to their IDs.
-- Write short clear card fronts, accurate answers, brief explanations, and meaningful alt text. Review factual content and rights to all assets before publishing.
+- Write short clear card fronts, accurate answers, brief explanations, meaningful alt text and image credit. Review factual content and rights to all assets before publishing.
 - Keep assets in the stated folder; no remote image dependencies. Run the validator and correct all failures.
 - On published updates, increment contentVersion and preserve IDs unless replacing the meaning. Publish manifest and assets together in a single commit.
 - For a publisher repository, maintain catalog.json with a unique entry for each published set. Validate the catalog and every referenced set before publication. See AUTHORING_GUIDE.md for the author workflow and AI instructions.
 - Keep a README with attribution, license and source information. Separate the license of the specification from each author's content license. A public specification license has not yet been selected; no new license is granted by publishing this draft for reference.
 
-A release-ready CLI validator and production sample sets are later development outputs. This handoff includes both machine-readable schemas, three small standalone fixtures, a publisher catalog fixture reusing those same set identities, draft structural/semantic directory validators and tests to help exercise the contract.
+A release-ready CLI validator is a later development output. Draft reference schemas and structural/semantic directory validators are included in this repository, along with tests for image credit. The reference handoff also includes three small standalone fixtures and a publisher catalog fixture reusing those same set identities.
 
 ## 6. References consulted
 

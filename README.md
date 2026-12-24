@@ -10,7 +10,7 @@ https://github.com/mcleodm3/flashcard-sets
 
 When catalog import is available in the app, open Import, paste the repository URL and choose the sets you want. Each set is imported and updated independently.
 
-The catalog contains five onboarding sets and 290 cards, including 50 photograph-based cards. View each visual set's PHOTO_CREDITS.md for image sources and licenses.
+The catalog contains five onboarding sets and 290 cards, including 50 photograph-based cards. Image source and license information is stored in the image block’s credit field and also recorded in each visual set’s PHOTO_CREDITS.md.
 
 ## Repository structure
 
@@ -35,6 +35,6 @@ See [AUTHORING_GUIDE.md](AUTHORING_GUIDE.md) for set structure, image rules, sta
 - Increment a set's content version for published changes. Keep existing card IDs when the meaning of a card is unchanged.
 - Include appropriate attribution and licensing information for each set.
 
-The canonical specification, schemas and reference tools will be published separately after testing. This repository contains authored content rather than the app's source code.
+The canonical specification and reference tools will be published separately after testing. Draft reference schemas and Python directory validators are included here for content authoring; this repository does not contain the app’s source code.
 
 This is a public repository. Do not commit personal usage history, private notes or other personal information.

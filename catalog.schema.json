@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Publisher catalog v1",
+  "description": "Draft companion schema. Unique IDs and paths, manifest consistency and file safety require semantic checks.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "title", "sets"],
+  "properties": {
+    "schemaVersion": {"type": "integer", "const": 1},
+    "title": {"type": "string", "pattern": "\\S"},
+    "sets": {
+      "type": "array",
+      "maxItems": 1000,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "title", "path"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}(?![\\s\\S])"
+          },
+          "title": {"type": "string", "pattern": "\\S"},
+          "path": {
+            "type": "string",
+            "maxLength": 256,
+            "pattern": "^sets/[A-Za-z0-9_-]+/set\\.json(?![\\s\\S])"
+          },
+          "description": {"type": "string"},
+          "cardCount": {"type": "integer", "minimum": 1, "maximum": 5000}
+        }
+      }
+    }
+  }
+}
