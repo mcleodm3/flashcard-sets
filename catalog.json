@@ -3,13 +3,6 @@
   "title": "Flashcard Sets",
   "sets": [
     {
-      "id": "a937a22f-865f-54c4-a30a-1859446c8f26",
-      "title": "Star Wars Trivia",
-      "path": "sets/star-wars/set.json",
-      "description": "Trivia from Episodes I–VI and the making of the films.",
-      "cardCount": 60
-    },
-    {
       "id": "e6a9aeaf-ac83-5d91-90c2-f143251f8ce5",
       "title": "Conversation Starters",
       "path": "sets/conversation/set.json",
