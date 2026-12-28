@@ -1,9 +1,11 @@
 {
   "schemaVersion": 1,
   "id": "e6a9aeaf-ac83-5d91-90c2-f143251f8ce5",
-  "contentVersion": 2,
+  "contentVersion": 3,
   "title": "Conversation Starters",
   "description": "Questions for friends, families and new acquaintances. No right or wrong answers.",
+  "author": "Mike McLeod",
+  "license": "CC-BY-4.0",
   "language": "en",
   "reversible": false,
   "categories": [

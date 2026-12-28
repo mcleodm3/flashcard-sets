@@ -1,9 +1,11 @@
 {
   "schemaVersion": 1,
   "id": "f9939c8e-4213-5ba6-9752-2f84bdf5d4ef",
-  "contentVersion": 5,
+  "contentVersion": 6,
   "title": "Name That Animal",
   "description": "Identify animals from photographs and discover a fact about each.",
+  "author": "Mike McLeod",
+  "license": "CC-BY-4.0",
   "language": "en",
   "reversible": false,
   "categories": [

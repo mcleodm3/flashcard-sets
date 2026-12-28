@@ -12,6 +12,8 @@ When catalog import is available in the app, open Import, paste the repository U
 
 The catalog contains five onboarding sets and 290 cards, including 50 photograph-based cards. Image source and license information is stored in the image block’s credit field and also recorded in each visual set’s PHOTO_CREDITS.md.
 
+The license specified in each set's manifest applies only to the card text. Photographs retain their individual licenses, as documented in their image credits.
+
 ## Repository structure
 
 ```

@@ -1,9 +1,11 @@
 {
   "schemaVersion": 1,
   "id": "a25ee73d-2acf-512d-a9f3-3faacb5acfa9",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "title": "Countries and Capitals",
   "description": "Practice 60 countries and their capitals in either direction. Select a geographic region or study the full set.",
+  "author": "Mike McLeod",
+  "license": "CC-BY-4.0",
   "language": "en",
   "reversible": true,
   "categories": [

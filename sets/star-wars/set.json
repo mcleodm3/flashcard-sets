@@ -1,9 +1,11 @@
 {
   "schemaVersion": 1,
   "id": "a937a22f-865f-54c4-a30a-1859446c8f26",
-  "contentVersion": 7,
+  "contentVersion": 8,
   "title": "Star Wars Trivia",
   "description": "Trivia from Episodes I–VI and the making of the films.",
+  "author": "Mike McLeod",
+  "license": "CC-BY-4.0",
   "language": "en",
   "reversible": false,
   "categories": [

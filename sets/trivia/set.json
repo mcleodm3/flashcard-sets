@@ -1,9 +1,11 @@
 {
   "schemaVersion": 1,
   "id": "4c8a4905-79ae-5dd6-b718-6cab0e4d4419",
-  "contentVersion": 2,
+  "contentVersion": 3,
   "title": "General Knowledge Trivia",
   "description": "Family-friendly factual trivia with a mix of accessible and challenging questions.",
+  "author": "Mike McLeod",
+  "license": "CC-BY-4.0",
   "language": "en",
   "reversible": false,
   "categories": [
